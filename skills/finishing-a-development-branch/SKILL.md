@@ -1,225 +1,135 @@
 ---
 name: finishing-a-development-branch
-description: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+description: "Use when verified work needs integration or cleanup of an existing task-created branch/worktree, or the user explicitly requests merge, PR, or branch lifecycle handling."
 ---
 
 # Finishing a Development Branch
 
 ## Overview
 
-**Core principle:** Verify tests → Detect environment → Present options → Execute choice → Clean up.
+Integration choice and checkout lifetime are separate. Verify first, mutate only
+task-owned resources, then prove what was removed or retained.
 
-**Announce at start:** "I'm using the finishing-a-development-branch skill to complete this work."
+**Core principle:** fresh evidence -> authorized integration -> ownership-aware
+cleanup -> Git/path readback.
 
-## Step 1: Verify Tests
+**Announce at start:** explain which branch/worktree lifecycle is being closed.
 
-Run the project's full test suite (`npm test` / `cargo test` / `pytest` / `go test ./...`).
+## Step 1: Environment and Ownership Detection
 
-**If tests fail**, report the failures and stop — the menu comes after a green suite:
+Read the task's `TaskStartSnapshot` and current repository state. Record:
 
-```
-Tests failing (<N> failures). Must fix before completing:
+- root, `HEAD`, branch/detached state, upstream divergence, and active Git ops;
+- staged/unstaged/untracked paths and the task-owned delta;
+- `git worktree list --porcelain`;
+- branch/worktree creator, task ownership, base branch, and cleanup trigger.
 
-[Show failures]
-```
+Stop on conflicts, unexplained detached state, failed verification, dirty/untracked state in
+a cleanup target, or unknown ownership. Do not infer the base from the names
+`main` or `master`; use task records, repository authority, or explicit user
+direction. Never auto-stash, reset, clean, pull, rebase, amend, force-push, or
+bypass hooks.
 
-**If tests pass:** continue to Step 2.
+For a trusted host-managed detached checkout, follow the repository's approved
+managed-workspace contract: verify host binding, default cwd, root, and HEAD;
+then use its scoped local-commit and native handoff path. Report detached HEAD
+in the receipt. This exception does not authorize automatic deletion of the
+detached checkout or bypass unknown ownership/binding.
 
-## Step 2: Detect Environment
+If no task-created branch/worktree exists and integration was not requested,
+skip this workflow: report the local task commit plus `Task clean` and
+`Repository clean`; do not invent merge/PR ceremony.
 
-```bash
-GIT_DIR=$(cd "$(git rev-parse --git-dir)" 2>/dev/null && pwd -P)
-GIT_COMMON=$(cd "$(git rev-parse --git-common-dir)" 2>/dev/null && pwd -P)
-# Capture now, while still inside the workspace — Step 5 changes directory
-# before cleanup (Step 6) needs this value
-WORKTREE_PATH=$(git rev-parse --show-toplevel)
-```
+## Step 2: Fresh Verification
 
-This determines which menu to show and how cleanup works:
+Run the smallest current-authority test set that proves the completed task. If
+it fails, preserve all work and return to diagnosis. Do not present the branch
+as ready.
 
-| State | Menu | Cleanup |
-|-------|------|---------|
-| `GIT_DIR == GIT_COMMON` (normal repo) | Standard 3 options | No worktree to clean up |
-| `GIT_DIR != GIT_COMMON`, named branch | Standard 3 options | Provenance-based (see Step 6) |
-| `GIT_DIR != GIT_COMMON`, detached HEAD | Reduced 2 options (no merge) | Externally managed — leave in place |
+## Step 3: Choose the Authorized Outcome
 
-## Step 3: Determine Base Branch
+When a task branch actually needs disposition, present only applicable choices:
 
-The base branch is whatever this work forked from — usually named in the
-plan, the conversation, or the branch's upstream. If it is not already
-known, ask: "This branch split from <your best guess> - is that correct?"
-Confirm before merging: merging into the wrong base is expensive to undo.
+1. merge into the recorded base locally;
+2. push and create/update a PR;
+3. keep the branch for later integration;
+4. discard the exact task-owned branch/worktree.
 
-## Step 4: Present Options
+Push, PR, remote deletion, release, and force operations require explicit user
+authorization. Discard requires a fresh, exact typed confirmation naming branch,
+worktree path, and commits/delta to lose. Generic agreement is insufficient.
 
-**Normal repo and named-branch worktree — present exactly these 3 options:**
+## Step 4: Execute Without Hidden Mutation
 
-```
-Implementation complete. What would you like to do?
+### Local merge
 
-1. Merge back to <base-branch> locally
-2. Push and create a Pull Request
-3. Keep the branch as-is (I'll handle it later)
+Verify the target checkout is safe, switch to the recorded base, merge without an implicit pull,
+and rerun verification on the merged result. If integration
+or verification fails, preserve both histories and stop.
 
-Which option?
-```
+### Push or PR
 
-**Detached HEAD — present exactly these 2 options:**
+Push only the authorized task branch and create/update the PR with summary and
+fresh test evidence. PR creation does not itself prove merge and does not
+require the temporary worktree to remain.
 
-```
-Implementation complete. You're on a detached HEAD (externally managed workspace).
+### Keep branch
 
-1. Push as new branch and create a Pull Request
-2. Keep as-is (I'll handle it later)
+Retain the branch. Remove a clean task-created temporary worktree by default;
+retain it only for an explicit ongoing-checkout need and report why.
 
-Which option?
-```
+### Discard
 
-Present the menu exactly as written — concise, with every option coming
-from the list above. Discarding the work happens only in response to your
-human partner explicitly asking for it (see "If your human partner asks to
-discard the work" below). Wait for their answer; the integration decision
-is theirs.
+After exact confirmation, remove only the named clean task-owned worktree, then
+the named branch. If either differs from the confirmation, stop and ask again.
 
-## Step 5: Execute Choice
+## Step 5: Prove Integration Before Branch Deletion
 
-### Option 1: Merge Locally
+Use evidence matching the merge strategy:
 
-```bash
-# Get main repo root for CWD safety
-MAIN_ROOT=$(git -C "$(git rev-parse --git-common-dir)/.." rev-parse --show-toplevel)
-cd "$MAIN_ROOT"
+- merge/fast-forward: prove the task tip is an ancestor of the recorded base;
+- squash/rebase: use fresh PR merge metadata plus strategy-appropriate patch
+  equivalence (`git cherry` for rebased commits; stable patch-id or bounded
+  changed-path/tree comparison for squashes), not an ancestor-only test;
+- unmerged/open PR: keep the branch unless discard was exactly confirmed.
 
-# Merge first — verify success before removing anything
-git checkout <base-branch>
-git pull
-git merge <feature-branch>
+Never delete a branch merely because a PR was opened or a similarly named
+commit exists.
 
-# Verify tests on merged result
-<test command>
-```
+## Step 6: Cleanup in Dependency Order
 
-If tests fail on the merged result: stop, leave the worktree and branch in
-place, and investigate — nothing has been pushed, so the merge is local
-and recoverable.
+For a clean task-owned resource:
 
-Once the merged result is green: clean up the worktree (Step 6), then
-delete the branch:
+1. move to another safe registered checkout; never remove the current working directory;
+2. remove/unregister the worktree first with `git worktree remove <exact-path>`;
+3. read back `git worktree list --porcelain`;
+4. verify the exact path no longer exists;
+5. only then delete an integrated or exactly confirmed branch;
+6. read back branch refs, `HEAD`, and repository status.
 
-```bash
-git branch -d <feature-branch>
-```
+Do not use routine `--force`, global `git worktree prune`, wildcard deletion, or
+cleanup of resources absent from the task ownership record. On Windows, Git may
+unregister a worktree while its directory remains locked: re-check registration
+and the exact resolved path, remove only a proven task-owned clean residual when
+safe, otherwise retain it and report the lock/path. Never widen deletion scope.
 
-### Option 2: Push and Create PR
+## Final Git Receipt
 
-```bash
-git push -u origin <feature-branch>
-# From a detached HEAD, name the new branch on the remote:
-# git push origin HEAD:refs/heads/<new-branch>
-```
+Report:
 
-Then create the pull/merge request against <base-branch> with the forge's
-tooling — its CLI if one is available, or the creation URL most forges
-print when you push — following the repo's PR template and conventions if
-present, and report the URL to your human partner.
+- current branch and commit SHA/message, or the reason no commit exists;
+- `Task clean: yes|no` and `Repository clean: yes|no` independently;
+- branch/worktree created, removed, or retained, with evidence/reason;
+- integration evidence and any remaining user action.
 
-Keep the worktree — your human partner iterates on PR feedback there.
+`Task clean` means no uncommitted task-owned delta remains. `Repository clean`
+means no staged, unstaged, or untracked repository state remains.
 
-### Option 3: Keep As-Is
+This is a local Git receipt, not authoritative completion or merge truth beyond
+the evidence read back.
 
-Report: "Keeping branch <name>. Worktree preserved at <path>."
+## Integration
 
-### If your human partner asks to discard the work
-
-This path exists only as a response to an explicit request to throw the
-work away. Confirm first:
-
-```
-This will permanently delete:
-- Branch <name>
-- All commits: <commit-list>
-- Worktree at <path>
-
-Type 'discard' to confirm.
-```
-
-Wait for that exact confirmation. When it arrives:
-
-```bash
-MAIN_ROOT=$(git -C "$(git rev-parse --git-common-dir)/.." rev-parse --show-toplevel)
-cd "$MAIN_ROOT"
-```
-
-Then clean up the worktree (Step 6) and force-delete the branch:
-
-```bash
-git branch -D <feature-branch>
-```
-
-## Step 6: Cleanup Workspace
-
-**Runs for Option 1 and confirmed discards.** Options 2 and 3 always
-preserve the worktree. Both callers have already changed directory to the
-main repo root — worktree removal must run from outside the worktree —
-and use the `GIT_DIR`/`GIT_COMMON`/`WORKTREE_PATH` values captured in
-Step 2, from before that directory change.
-
-**If `GIT_DIR == GIT_COMMON`:** Normal repo, no worktree to clean up. Done.
-
-**If `WORKTREE_PATH` is under `.worktrees/` or `worktrees/`:** Superpowers
-created this worktree — we own cleanup:
-
-```bash
-git worktree remove "$WORKTREE_PATH"
-git worktree prune  # Self-healing: clean up any stale registrations
-```
-
-**If removal is refused** (`contains modified or untracked files`): the
-worktree holds files that exist nowhere else — uncommitted plans, notes,
-or scratch work. Never `--force` on your own initiative. Show your human
-partner what is at stake and ask:
-
-```bash
-git -C "$WORKTREE_PATH" status --porcelain -uall
-```
-
-```
-Worktree removal refused — these files were never committed:
-
-<file list>
-
-1. Commit them to <branch> before cleanup
-2. Move them into <main repo root>
-3. Delete them (unrecoverable)
-
-Which?
-```
-
-Carry out the choice, then remove the worktree.
-
-**Otherwise:** The host environment owns this workspace — leave it in
-place. If your platform provides a workspace-exit tool, use it.
-
-## Quick Reference
-
-| Option | Merge | Push | Keep Worktree | Cleanup Branch |
-|--------|-------|------|---------------|----------------|
-| 1. Merge locally | yes | - | - | yes |
-| 2. Create PR | - | yes | yes | - |
-| 3. Keep as-is | - | - | yes | - |
-| Discard (explicit request only) | - | - | - | yes (force) |
-
-## Common Rationalizations
-
-| Excuse | Reality |
-|--------|---------|
-| "Tests passed earlier this session" | Run the suite on the tree you are about to integrate. A green run only proves the tree it ran on. |
-| "They obviously want it merged" | Integration is your human partner's decision. Present the menu and wait. |
-| "They seem done with this feature — I'll offer to discard it" | The menu is complete as written. Discard happens only when your human partner asks for it in so many words. |
-| "'Yeah, get rid of it' counts as confirmation" | Only the typed word `discard` authorizes deletion. |
-| "The PR is up, so the worktree is clutter now" | PR feedback gets fixed in that worktree. It stays until the work lands. |
-| "This other worktree looks stale — I'll clean it too" | Clean up only worktrees under `.worktrees/` or `worktrees/`. Everything else belongs to the host. |
-| "Removal refused — `--force` is just finishing the cleanup" | The refusal means files exist only in that worktree. `--force` destroys them permanently. Show your human partner and ask. |
-| "The merged-result failure is probably flaky" | A failing merged result stops everything. Branch and worktree stay put while you investigate. |
-| "The base branch is obviously main" | Confirm the fork point or ask. Merging into the wrong base is expensive to undo. |
-| "The push was rejected — force-push will fix it" | A rejected push means the remote moved. Investigate; force-push only on your human partner's explicit request. |
+Called only when branch/worktree integration or explicit lifecycle handling is
+in scope. Pairs with `using-git-worktrees` and
+`verification-before-completion`.

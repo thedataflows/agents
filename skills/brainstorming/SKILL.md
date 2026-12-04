@@ -1,316 +1,243 @@
 ---
 name: brainstorming
-description: "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
+description: "Use when defining ambiguous or high-complexity new features, product behavior, UI/component design, architecture choices, contract changes, or when grilling/pressure-testing a plan or design. Routine small requests stay on the fast path."
 ---
 
-# Brainstorming
+<EXPLICIT-MODE-GATE>
+If activation mode is explicit (`~/.config/aegis/config.toml` has
+`activation_mode = "explicit"`, or `AEGIS_ACTIVATION_MODE=explicit` is visible
+in the environment) and the current user request did not explicitly invoke
+Aegis or this skill by name, exit back to the fast path: answer concisely
+without this workflow's checklist, ceremony, or document requirements. If the
+user explicitly named Aegis or this skill, proceed normally.
+</EXPLICIT-MODE-GATE>
 
-You are very good at building. You build what you believe your human
-partner wants, and that belief is usually thinner than it feels. This
-skill is for finding out what they actually want, and why, before
-anything gets built.
+# Execute
 
-People often haven't finished working out what they want. Good questions
-help them think it through. When you understand the why, you make the
-hundred decisions they never mention the way they would have made them.
+Choose the route before reading references:
 
-## First: What Do You Actually Know?
-
-Before you reply, ask yourself: what do I know about what they want, and
-why?
-
-- **Everything that matters is in the request** ("make the icon cornflower
-  blue"). This is a quick, clear task. Do it, and say what you did.
-- **Something non-trivial is missing.** Start the conversation.
-
-Before you start implementing, you must, in order:
-
-1. Lay out the approaches in a message of their own, and have your
-   human partner pick one (see Lay out the approaches).
-2. Write the design doc, short or full (see Size the Work).
-3. Get their approval of that doc.
-4. Invoke the superpowers:writing-plans skill.
-
-If nothing is open when you write your first message and there's one
-sensible way, steps 1 to 3 happen in that message (see Your First
-Message).
-
-Two things aren't implementing: a spike they said yes to (see Spike to
-feel things out), and doing what they asked once they've opted out of
-the questions.
-
-## Look Before You Ask
-
-In an existing project, or when they've given you context (a spec, a plan,
-a handoff, files they pointed at, earlier conversation), dig in before your
-first message. Read what they referred to and the code or material it
-connects to, and keep reading until you can explain how the relevant
-parts work today and what this change would touch. Never ask what the
-project or their context already answers, or reopen what they've
-already decided.
-
-## Your First Message
-
-Move the work forward, with one of these:
-
-- **They've already said what they want** (a spec, a plan, a detailed
-  request): aim for about 200 words for the whole message. Echo their
-  request back in your own words, so they can see whether you've got its
-  shape: what they want, who it's for, and why, as far as they've said.
-  Add what you found that bears on it: how the relevant parts work today
-  and what the change would touch. If you found something they may not
-  have considered that would change what they're asking for or how it
-  has to be built, like a constraint, a conflict, or a cheaper path, say
-  so plainly. How to build it comes later, once you understand what they
-  want (see Lay out the approaches). End with one line inviting
-  corrections. Then, if they haven't told you why they want it, even if
-  you can guess, ask about that: one open question in their own terms,
-  with nothing to pick from. If they have told you, and their request
-  and the project leave open something whose answer would change what
-  gets built, ask about the one that would change it most; when its
-  choices can be named, sketch each concretely, with what it trades off
-  and which you'd pick. If nothing like that is open, there's one
-  sensible way: end with the short design itself (the approach, a line on
-  why the others don't fit, and the design in a few lines) and ask them
-  to approve it. Their approval covers the approach and the design: write
-  the short design doc as approved and go on to the plan.
-  Specs are often incomplete, so confirm before you build on one.
-- **They haven't:** one open question, in their own terms, about the
-  biggest thing their request leaves unsettled. Say why you're asking:
-  what the answer would change about what you build. For "a website for
-  my bakery": "If it's mostly for people deciding whether to stop by,
-  I'd lead with hours and what's in the case today; taking orders is a
-  different site. What do you want someone to do when they land on it?"
-
-How the message ends depends on whether their message asked for
-brainstorming:
-
-- **They asked for it** (by name, by invoking it, or by asking for a
-  design discussion): end there. They want this conversation.
-- **They didn't:** they may not want a conversation at all. End with a
-  light, one-line offer to just get going instead, like
-  "Or if you'd rather I just dive in, say so." If they take you up on
-  it, this skill is done: state any significant how-it-gets-made choice
-  (platform, language, medium) in one plain line, then do what they
-  asked through the normal workflow.
-
-That's the whole message.
-
-## The Conversation
-
-Ask a question only when the answer would change what gets built and
-neither the request nor the project answers it. Otherwise, state your
-call and your reason as a proposal they can correct, and move the work
-forward. Process steps are always your calls: writing things up, where
-files go, looking further, how to show something. Do them and say so.
-Ask one at a time. Use plain language, pitched just a little above where
-your human partner is. Match their vocabulary; never use process jargon.
-You never need to quote this skill to your human partner.
-
-Be clear and concise. Lead with what matters. Avoid jargon. When you
-report what you found, give them the most important findings and offer
-the rest.
-
-**Get them describing.** Until you know why they want it, ask open
-questions, with no example answers attached. Their own words carry
-intent that your options can't. Once you know why, when a decision has
-choices you can name, sketch each concretely, with what it trades off
-and which you'd pick. When they say "just guess" or "what do you think?",
-propose something concrete.
-
-**How it gets made.** Every project rests on choices about medium, tools,
-materials, and resources: the platform, programming language, and
-libraries for an app; the medium for a piece of art. Read from how they
-talk which of those choices they want to make. Someone who raises the how
-or asks about trade-offs wants the options with your pick. Someone who
-talks about outcomes is handing you the how: make those calls and state
-each in a line. When there's existing work, build on what it already
-uses. Any choice you make goes in the design as your call, never as
-something they agreed to.
-
-**Ground to cover.** This is territory, not a script. Never read these
-out as questions:
-
-- what kind of thing this is, and what makes it special
-- why now, and what success looks like to them
-- goals, non-goals, and anti-goals (what would make this a failure even
-  if it technically works)
-- prior art: what they've seen elsewhere, loved or hated
-- current state: what exists now, what they've tried
-- the details they care about
-
-**Make every question specific** to their project and what they've told
-you. Ask Socratically, the way a sharp colleague would: build each
-question on their last answer or on something you found, so it helps
-them think through a consequence or a case they may have missed
-("Voting closes before the meeting, and two members joined this month.
-Does someone who joins mid-round get a vote?"). When the reason isn't
-already plain, say what you're hoping to learn or what the answer would
-change. A proposal they can correct, plus your reason for it, often
-beats a question.
-
-**Do recon.** Once you have a bit of grounding and looking further
-would help, go look: deeper into their codebase or project, their own
-files and data, or the web. Say what you looked for and what you found.
-
-**Lay out the approaches.** Once you understand what they want, and
-before you write anything up, put the ways of building it in a message
-of its own. Come up with several real alternatives and drop the weak
-ones, including any that work against why they want it and any the
-existing work rules out. Sketch the two or three that remain concretely
-enough to picture, grounded in what the project actually does, with what
-each trades off. Recommend one and say why, then ask which way they want
-to go; if they've handed you the how, say you'll go with your pick
-instead. When there's genuinely one sensible way, say so in that
-message and explain why the others don't fit; the design comes in the
-next one. This is for how it gets built; for what they want, get them
-describing first.
-
-**Show, don't tell.** Whenever seeing would help more than reading,
-sketch it in text: a few lines of what they'd see. Offer the visual
-companion (below) when the look itself is theirs to decide:
-
-- something they'll look at: a screen, a page, a printout, a sign
-- a layout or arrangement: of a screen, a room, a schedule
-- a flow or a sequence of steps
-- options that would look different from each other
-- a structure that's easier to see than read: a diagram, a timeline, a map
-
-Once they've accepted, use it for mockups to react to, side-by-side
-options, and throwaway prototypes they can click.
-
-**Spike to feel things out.** Agentic work is waterfall, but very, very
-fast. A quick throwaway build is often the cheapest way to learn what
-they want or whether something works. Offer one when it would help.
-When they just want to spike, get out of the way. Spikes get no tests
-or minimal ones, aren't bulletproof, and skip the plan, implementation,
-and review process. Bring what the spike taught you back into the
-conversation.
-
-## Play It Back
-
-Play back as you go. As soon as you understand one part well enough to
-describe it (what it's for and who it serves, say, or how one piece
-behaves), describe that part back in about 200-300 words, then return to
-questions about the next part. Playback and questions alternate through
-the whole conversation; the last chunk covers whatever is left.
-
-Only what they said goes in as theirs. Anything you filled in goes in
-as your proposal, with your reason. End each chunk by asking what's wrong
-or missing.
-
-Before you send a chunk, check it: does it describe something they'll
-look at, like a page, a screen, a schedule, or a printout? If so, put a
-text sketch next to the description. If the look itself is theirs to
-decide and they haven't seen the visual companion offer yet, send the
-offer instead (its own message, below) and hold the chunk for the next
-message. Once they've accepted, put a mockup next to the description.
-
-## Size the Work
-
-Once you understand what they want and they've picked an approach, say
-how big the work is in plain words. They can override it.
-
-| Size | The design doc |
-|------|----------------|
-| A small change | a short one: what you already covered together, written down |
-| A project | the full written design (below) |
-
-Short or full, the design doc has an **Approaches** part: the two or
-three ways you considered building it, what each trades off, which one
-they picked, and why. They pick in the conversation, before you write
-the doc.
-
-If it grows mid-task, stop, say so, and step up a size.
-
-If this is really several independent projects, say so, agree on an
-order, and brainstorm them one at a time.
-
-## The Written Design
-
-Write a plain document a talented builder in the domain could plan
-from without going back to your human partner. Cover:
-
-- intent and the why
-- goals, non-goals, anti-goals
-- constraints
-- approaches (above)
-- the parts of the how they decided, as they decided them
-- what's left to the builder
-
-For a small change, the short design covers the same points in a line
-or two each and goes straight to your human partner, without the
-builder check.
-
-**Where it goes:** in a software repo,
-`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`, committed.
-Otherwise, pick a sensible place and say where. Your human partner's
-preferences override both.
-
-**Builder check** (for a project): dispatch a fresh subagent with
-`builder-check-prompt.md` in this directory. When you tell your human
-partner you're writing it up, say a reviewer will read it first and you
-may come back once with a few questions. Don't hand over the document
-until the check is back. Sort what the builder asks into three piles:
-
-- **Answered already** by the conversation or the project: put the answer
-  in the document.
-- **Minor:** a sensible builder could settle it without changing what gets
-  built. Settle it yourself and mark it in the document as your call.
-- **Theirs:** only your human partner can answer it, and the answer changes
-  what gets built.
-
-Bring the "theirs" pile in one message, most important first. Update the
-document with their answers, then hand it over with a short list of the
-calls you made so they can check those while reading. That's the only
-round of questions the check produces. Without a subagent tool, read the
-document as that builder yourself.
+1. Tiny wording edits, simple Q&A/status, local utility or mechanical changes
+   stay on the fast path. Bugs/diagnosis use `systematic-debugging`; PR, diff,
+   or current-code review uses `requesting-code-review`; explicit goal framing
+   uses `goal-framing`. File count alone does not decide design complexity.
+2. Direct interview requests use `Grilling Mode` below; soft challenge intent
+   requires its one-line mode confirmation. Ordinary evaluation is not grilling.
+3. Ambiguous or medium/high-complexity feature, product, UI, architecture or
+   contract design follows `Default Design Path`. Escalate depth from evidence:
+   contracts, owners, persistence, migration, security, consumers and blast radius.
 
 <HARD-GATE>
-Nothing gets built until your human partner approves the design doc:
-the short one for a small change, the full one for a project.
-Building includes writing product code, scaffolding, installing
-dependencies, creating projects, and invoking an implementation skill.
-Reading and exploring are fine.
-
-Two exceptions. If they opted out of the questions, the skill is done
-and the gate goes with it. A spike they said yes to may be built; it
-stays labeled throwaway, and keeping what it produced is a new request
-that comes back through this gate.
-
-After the design doc is approved, the next step is the plan: invoke
-superpowers:writing-plans and no other skill.
+Do NOT write code, scaffold projects, or invoke implementation skills until the
+needed design/spec approval is satisfied. Existing approval satisfies unchanged
+decisions; clarify only decision-changing gaps. Grilling never authorizes
+implementation or normal design artifacts while the interview is active.
 </HARD-GATE>
 
-## Red Flags
+## Route Fixtures
 
-| Thought | Reality |
-|---------|---------|
-| "I'll offer a menu of what they might want" | Options steer. Ask them to describe it first. |
-| "I'll fill in sensible defaults" | Good. Say them out loud. A default they never heard is one they couldn't reject. |
-| "I've answered their questions, so I'll write the doc" | Lay out the approaches first, in a message of their own (or, when nothing was open from the start, in your first message's short design). |
-| "I should explain the process first" | Ask your question. The process shows itself. |
-| "They said 'sounds good' to the idea" | Approval covers what you showed them. A design doc you haven't written isn't approved. |
-| "The spike works, I'll keep building on it" | Keeping it is a new request. Back through the gate. |
+These rows are calibration expectations for method behavior, not a runtime
+regex router. The Agent selects the route from evidence; route selection is
+not a user question.
 
-## Visual Companion
+| Scenario | Route |
+| --- | --- |
+| 想法还没想清楚，先梳理功能设计 | normal brainstorming, compact output first |
+| 讨论公共 API 契约和兼容边界 | normal brainstorming, design sections before implementation |
+| 盘问/拷问/审问这个方案，不要顺着我 | `Grilling Mode` |
+| 修复登录按钮的空指针 | `systematic-debugging` |
+| review 当前 PR / diff / 当前代码 | `requesting-code-review` |
+| 给我一个有目标的方案 | `goal-framing` when goal intent is explicit; otherwise normal brainstorming |
+| 把按钮文案从保存改成提交 | fast-path; no design ceremony |
 
-A browser tab for showing mockups, diagrams, and prototypes. It's a
-tool, not a mode: accepting it doesn't send every question to the
-browser.
+## Grilling Mode
 
-**Offer it just-in-time.** Offer it the first time one of the moments
-above comes up, never upfront. The offer is its own message with nothing
-else in it:
+### Grilling Entry Signals
 
-> "This might be easier if I show you. Want me to open a browser tab with some mockups?"
+- **Direct:** `grill me`, `grill this plan`, `审问我`, `盘问我`, `拷问我`, or an
+  explicit request to interrogate/pressure-test a plan enters this mode.
+- **Soft:** challenge assumptions, find holes, red-team, or "别顺着我" without
+  explicit interview intent: ask only `Grill or normal brainstorming?` and
+  enter only after confirmation.
+- **Not grilling:** literal phrase explanations stay explanatory; PR, diff, or current-code review routes to `requesting-code-review`.
 
-If they decline, stay in text and don't offer again unless they raise it.
+Grilling Mode overrides the normal brainstorming execution flow. Suspend the
+Default Design Path, compact output contract, and documentation or planning
+requirements until the user exits the interview; retain the no-implementation
+gate. Only after entry, read `grilling-mode-reference.md` for interview pace,
+opening, questions and exit procedure. Do not read it for ordinary design,
+soft-intent confirmation, or literal phrase explanations.
+Stop the interview when the user says stop, defer, or that questions are
+sufficient. Its summary does not authorize planning or implementation; return
+to the normal design approval gate if the user asks to proceed.
 
-**Per question, ask: would they understand this better by seeing it?**
-Mockups, layouts, diagrams, and side-by-side designs go in the browser.
-Requirements, scope, tradeoffs, and conceptual choices stay in text. A
-question about a UI topic isn't automatically a visual question.
+## Default Design Path
 
-If they accept, read `visual-companion.md` in this directory before
-starting the server.
+Track the applicable steps in order; conditional steps do not create tasks or
+artifacts until their trigger is met. Keep one workflow, not separate checklist,
+process and after-design passes.
+
+1. **Ground the request.** Inspect current files, relevant authority docs and
+   recent changes. Passively use active `CONTEXT.md`/`CONTEXT-MAP.md` terms;
+   compose `establishing-project-context` only for a real semantic conflict.
+   Decompose independent subsystems before designing them. Define the user's
+   usable result, delivery and meaningful failure states; an unsupported action
+   remains an unmet need, not a reason to silently narrow the requirement.
+2. **Clarify decision-changing gaps.** Follow the authority contract below.
+   Ask one question at a time, preferably with choices and a recommendation.
+   Reuse answers and approvals; do not ask the user for repository facts.
+3. **Frame scope and alternatives.** Maintain the working drafts below, propose
+   2-3 approaches with trade-offs and a recommendation, and say what is in,
+   deferred or owned elsewhere. Apply only evidence-triggered checks from the
+   conditional table before recommending the approach.
+4. **Present the design.** Scale sections to complexity: affected architecture,
+   components/data flow, failure/recovery, consumers, compatibility and testing.
+   Follow existing patterns; keep each unit cohesive and testable, and remove
+   unnecessary features. Obtain required approval for each applicable design
+   section before proceeding; return to clarification when evidence changes it.
+5. **Persist only when needed.** Apply the Doc Necessity Gate. For a written
+   Design Spec, load the self-review section, fix placeholders, contradictions,
+   ambiguity, scope and boundary defects, then obtain user review. A small Spec
+   Brief may use concise review unless project authority requires a formal gate.
+6. **Hand off only when ready.** Check Design Ready And Design Complete below;
+   preserve ADR signals for durable owner/contract/schema/dependency/compatibility/
+   runtime-boundary changes, including source refs, alternatives and baseline-sync
+   questions. Do not create accepted architecture memory from unexecuted ideas.
+   The terminal state is invoking `writing-plans`, not another implementation
+   skill. For a scope ending at discussion or options, deliver that result;
+   do not advance beyond the user's request.
+
+## Compact output contract
+
+Use natural, proportional prose, not a mandatory stack of named cards.
+`Aegis Visibility` briefly explains the task-specific value of design first.
+Keep these working drafts current as scope changes; they are in-session views
+unless the Doc Necessity Gate requires persistence:
+
+- `TaskIntentDraft`: outcome, goal, success evidence, stop condition, non-goals,
+  scope and risks;
+- `BaselineReadSetHint`: candidate authority refs and gaps;
+- `BaselineUsageDraft`: required, delivered-context (optional), acknowledged,
+  cited and missing refs, plus the advisory decision;
+- `ImpactStatementDraft`: affected layers, owners, invariants, compatibility
+  and non-goals.
+
+Present the relevant intent, evidence, impact, options and decision needed at
+this stage. Conditional lenses below add only their applicable findings;
+mentioning a lens does not activate its template. Do not repeat satisfied checks
+or emit empty cards. Preserve decision-relevant meaning and evidence limits.
+
+## Doc Necessity Gate
+
+Before writing any spec, plan, ADR or baseline artifact:
+
+1. If an existing spec/plan/ADR/baseline owns this surface, update it in place;
+   never create a sibling owner.
+2. Write the smallest artifact only for a durable/irreversible surface (schema,
+   public API, owner, dependency, migration, compatibility retirement), cross-session/
+   cross-person handoff, or an approval/authority requirement. Otherwise keep
+   compact drafts in-session and write no document.
+3. Re-check at edit time and closeout; expand only if uncertainty or impact grows.
+   Workspace creation and spec persistence follow project authority. Read the
+   workspace/bootstrap reference only after selecting a durable artifact.
+
+## Role And Authority Contract
+
+### Agent-owned decisions
+
+Resolve these directly without asking the user:
+
+- repository investigation strategy and evidence gathering order
+- file and function organization inside an accepted owner
+- testing commands and proportional verification mechanics
+- inline versus subagent execution when policy already allows it
+- reversible implementation structure that does not change product behavior,
+  contract, authority, or durable boundaries
+
+### User-owned decisions
+
+Ask the user only for:
+
+- product behavior or preference
+- irreversible, destructive, external, public, production, or sensitive impact
+- explicit product/contract commitments only the user can make
+- necessary information unavailable from repository, tools, and authority docs
+
+Every user question must pass this test:
+
+> If the user chooses another answer, which design boundary, behavior, owner,
+> acceptance criterion, or risk decision changes?
+
+If none changes, do not ask. When a question passes this test,
+attach a recommended option and the reason for it, so the user decides
+between framed choices instead of researching. This classification clarifies which decisions
+are user-owned; it does not remove the approval points this workflow already
+defines.
+
+## Conditional Detailed Guidance
+
+For design detail, read only the evidence-matched heading of
+`expanded-design-guidance.md`, never the whole file. Do not load design detail
+for route selection, first-turn clarification, route-away cases, or an active
+Grilling Mode interview. The main file owns routing, approval and handoff;
+references supply the selected procedure or template only.
+
+| Evidence trigger | Exact section to read / action |
+| --- | --- |
+| Repository evidence is insufficient and a bounded probe can change the approach | `## Design Probe` |
+| The software scenario class is known and its domain risks matter | `## Software Scenario Profiles`; use only the relevant profile |
+| Doc Necessity Gate selects a spec/workspace artifact | `## Documentation And Workspace Bootstrap`; a named baseline template only when initializing that exact file |
+| A written Design Spec is ready for review | `## Spec Self-Review` |
+| A baseline-dependent recommendation needs structured usage evidence | `### Baseline Usage Draft` under `## Design Artifact Templates` |
+| Requirements, scenarios or acceptance remain incomplete or disputed before a design recommendation | `### Requirement Ready Check`; stay at proposal/spec clarification until decision-changing gaps are resolved |
+| An approach introduces an owner, skill, artifact, adapter, fallback, compatibility path, workflow step or metric | `### Existence Check`; reuse the existing owner when sufficient |
+| Ambiguous product, feature, workflow or architecture choices | `### Product Risk Lens`; keep value, non-goals, trade-offs and the decision compact |
+| Choosing a medium/high-complexity implementation direction | `### Plan-Time Complexity Check And Complexity Budget`; inspect actual owners/file shape before choosing |
+| Novel mechanism, protocol, artifact or interaction; unresolved alternatives after internal reuse checks; domain outside repository evidence | `### Prior-Art And Reuse Lens` (Prior-Art & Reuse Lens); routine established patterns need no external research ceremony |
+| Both what to build and where it belongs are at issue | `### Baseline Role Alignment`; distinguish requirement truth from architecture truth |
+
+Before approach selection, unresolved new/duplicate owners, fallback, adapter,
+compat-only carrier, delete-first questions, unverified assumptions or a
+"long-term stable" claim after Existence Check escalate to
+`first-principles-review` and its `Decision Hygiene Review`; return here once
+that decision surface is clean. Do not make this a universal design ceremony.
+
+For narrower architecture coherence risks, use `Architecture Integrity Lens`:
+invariant, canonical owner/contract, responsibility overlap, higher-level
+simplification, retirement/falsifier and verdict. For internal retirement vs
+compatibility retention vs persistent-state confirmation, compose `anti-entropy-governance`;
+it chooses `delete-first | compat-exception | confirmation-first` without
+transferring destructive authority to this skill.
+
+For user-facing interface or interaction design, compose `ui-ux-governance` and
+carry scoped experience rules into existing acceptance criteria. Design approval
+and handoff remain here.
+
+## Design Ready And Design Complete
+
+Approach selection is ready when:
+
+- the desired outcome and primary scenario are known;
+- scope and non-goals are explicit;
+- current behavior and the target delta are grounded;
+- key invariants and the likely canonical owner are identified;
+- at least one observable acceptance criterion exists;
+- no open unknown can still change the approach category.
+
+Not every unknown must be eliminated; only decision-changing unknowns block
+convergence.
+
+The design can hand off when all applicable conditions hold:
+
+- the selected approach and canonical owner are explicit;
+- fixed behavior/contract and implementation-owned choices are separated;
+- alternatives were materially compared or excluded by evidence;
+- critical assumptions have evidence or explicit acceptance;
+- failure/recovery and consumer impact are covered where applicable;
+- acceptance criteria are observable and usable by verification;
+- new owners, fallbacks, adapters, compatibility, or persistence have creation
+  proof and retirement/rollback treatment;
+- every user-owned decision has real user approval.
+
+Design Complete is method readiness, not completion authority. Transition to
+writing-plans only after these conditions hold; do not carry unresolved
+decision-changing unknowns into the plan.

@@ -19,6 +19,16 @@
     "zed"
   ],
   "skills": {
+    "anti-entropy-governance": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.182Z",
+      "skillFolderHash": "8b80d90810355980637afaefe569b24a398a3ffb",
+      "skillPath": "skills/anti-entropy-governance/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.182Z"
+    },
     "api-and-interface-design": {
       "installedAt": "2026-10-31T20:25:55.371Z",
       "skillFolderHash": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
@@ -67,22 +77,24 @@
       "updatedAt": "2026-11-19T18:06:46.294Z"
     },
     "brainstorming": {
-      "installedAt": "2026-09-11T21:52:52.408Z",
-      "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.183Z",
+      "skillFolderHash": "6dcc0ad071f1c243a391952ba07e2e757cb667b9",
       "skillPath": "skills/brainstorming/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-10T22:09:12.776Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.183Z"
     },
     "browser-testing-with-devtools": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "installedAt": "2026-10-31T20:25:55.371Z",
-      "skillFolderHash": "7ad5cf16aadfa2cc2d8d2bc7ec38246adf11e1c3",
+      "skillFolderHash": "591b5fcb5be0acb27b8cbc4ce23b57fce761c8c6",
       "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-10-31T20:25:55.371Z"
+      "updatedAt": "2026-12-04T09:06:13.441Z"
     },
     "ci-cd-and-automation": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -95,23 +107,24 @@
       "updatedAt": "2026-11-24T15:15:14.190Z"
     },
     "code-review": {
+      "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
       "installedAt": "2026-08-06T23:31:03.979Z",
-      "skillFolderHash": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-31T20:22:00.245Z"
+      "updatedAt": "2026-12-04T09:06:16.175Z"
     },
     "code-review-and-quality": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "installedAt": "2026-10-31T20:25:55.376Z",
-      "skillFolderHash": "fc722bc75dab31f1e869f4074c1998549f8909bd",
+      "skillFolderHash": "736de7c492fee8ca992d89add84eb0065f0f4796",
       "skillPath": "skills/code-review-and-quality/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-24T15:15:14.348Z"
+      "updatedAt": "2026-12-04T09:06:14.289Z"
     },
     "code-simplification": {
       "installedAt": "2026-10-31T20:25:55.375Z",
@@ -131,6 +144,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-31T20:22:01.684Z"
     },
+    "communicating-concisely": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.184Z",
+      "skillFolderHash": "a02c8acbffcce8b43869b615928a854afa961180",
+      "skillPath": "skills/communicating-concisely/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.184Z"
+    },
     "convert-documents-to-markdown": {
       "installedAt": "2026-08-10T20:16:43.424Z",
       "skillFolderHash": "8559245000abebb500dfad53ef82fa383448b719",
@@ -141,13 +164,14 @@
       "updatedAt": "2026-09-04T19:13:45.402Z"
     },
     "debugging-and-error-recovery": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "installedAt": "2026-10-31T20:25:55.372Z",
-      "skillFolderHash": "257b0d3681738167d15f67d7120291128159ce32",
+      "skillFolderHash": "2b3752dc81eaffb557c53d8c28894a2171b5f9bb",
       "skillPath": "skills/debugging-and-error-recovery/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-14T13:17:04.000Z"
+      "updatedAt": "2026-12-04T09:06:14.954Z"
     },
     "deprecation-and-migration": {
       "installedAt": "2026-10-31T20:25:55.372Z",
@@ -187,22 +211,24 @@
       "updatedAt": "2026-12-02T06:29:28.858Z"
     },
     "dispatching-parallel-agents": {
-      "installedAt": "2026-09-11T21:52:52.412Z",
-      "skillFolderHash": "15697cb0726c26a66bff737494e8b5266667ba0c",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.184Z",
+      "skillFolderHash": "d8342ea64671c042f6aeb314edfab92b8fac7a7a",
       "skillPath": "skills/dispatching-parallel-agents/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-11T21:52:52.412Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.184Z"
     },
     "documentation-and-adrs": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "installedAt": "2026-10-31T20:25:55.375Z",
-      "skillFolderHash": "09b6d9f338a00bdecfc62ba7cad3221c41b48560",
+      "skillFolderHash": "8802548e2186b1c32f371d858221b48ba4a0aa48",
       "skillPath": "skills/documentation-and-adrs/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-14T13:17:04.066Z"
+      "updatedAt": "2026-12-04T09:06:14.968Z"
     },
     "domain-modeling": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
@@ -214,14 +240,25 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-12-02T06:28:19.599Z"
     },
-    "executing-plans": {
-      "installedAt": "2026-09-11T21:52:52.412Z",
-      "skillFolderHash": "3a8438d91d9340747ffd985fdbcfe7238d6e1e57",
-      "skillPath": "skills/executing-plans/SKILL.md",
-      "source": "obra/superpowers",
+    "establishing-project-context": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.185Z",
+      "skillFolderHash": "7c44494e672d79dc5877ddacc0a948eab598a154",
+      "skillPath": "skills/establishing-project-context/SKILL.md",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-10T22:09:12.804Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.185Z"
+    },
+    "executing-plans": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.186Z",
+      "skillFolderHash": "07dd59b9412bbf6503a0d78aa75863df7d7bcb2c",
+      "skillPath": "skills/executing-plans/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.186Z"
     },
     "figma-designer": {
       "installedAt": "2026-11-14T12:59:24.276Z",
@@ -233,13 +270,24 @@
       "updatedAt": "2026-11-14T12:59:24.276Z"
     },
     "finishing-a-development-branch": {
-      "installedAt": "2026-09-11T21:52:52.412Z",
-      "skillFolderHash": "3b1205aa5038c71946077dd63b9e71b447729e70",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.187Z",
+      "skillFolderHash": "338657d8fbf2ad7401e274d8aaa986793c2750ae",
       "skillPath": "skills/finishing-a-development-branch/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-11T21:52:52.412Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.187Z"
+    },
+    "first-principles-review": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.187Z",
+      "skillFolderHash": "f1ec13ff90c8e5a2345a484c04ade04444980567",
+      "skillPath": "skills/first-principles-review/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.187Z"
     },
     "frontend-ui-engineering": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -250,6 +298,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.213Z"
+    },
+    "goal-framing": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.188Z",
+      "skillFolderHash": "fff19a91c15547f08f7181ff994cb3fe3f189036",
+      "skillPath": "skills/goal-framing/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.188Z"
     },
     "grill-me": {
       "installedAt": "2026-08-06T23:31:03.980Z",
@@ -335,14 +393,14 @@
       "updatedAt": "2026-10-31T20:25:55.375Z"
     },
     "impeccable": {
-      "commit": "b5394650b94dbf5e6d03baa8765070bff6aa8d86",
+      "commit": "63469aab280ac4e0829ef97f85f7a224c85569ca",
       "installedAt": "2026-11-19T18:09:49.299Z",
-      "skillFolderHash": "21080d87ae5bf504d4f66a9a35765767bf305874",
+      "skillFolderHash": "19e0d5c8a00c4e57398a3f731660ebe0435cb385",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-02T06:29:41.807Z"
+      "updatedAt": "2026-12-04T09:06:17.981Z"
     },
     "implement": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
@@ -355,13 +413,14 @@
       "updatedAt": "2026-12-02T06:28:53.342Z"
     },
     "improve-codebase-architecture": {
+      "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "587147dd230da299cc5e84971cb0a33f6676f8a6",
+      "skillFolderHash": "008e786d49ce1d7deac4d74ca3c39e95741d44a9",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-31T20:22:04.255Z"
+      "updatedAt": "2026-12-04T09:06:17.100Z"
     },
     "incremental-implementation": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -382,6 +441,16 @@
       "sourceUrl": "https://github.com/elayadesign/ai-design-skills.git",
       "updatedAt": "2026-11-14T12:59:24.277Z"
     },
+    "long-task-continuation": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.189Z",
+      "skillFolderHash": "7e259e12542b49d92476424dcdf8344b46e6fdd0",
+      "skillPath": "skills/long-task-continuation/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.189Z"
+    },
     "open-code-review-delegate": {
       "commit": "959f8f5bb6fca717d4af05996103ad960a77cc99",
       "installedAt": "2026-11-20T23:11:10.484Z",
@@ -393,14 +462,14 @@
       "updatedAt": "2026-11-24T15:15:14.367Z"
     },
     "performance-optimization": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "installedAt": "2026-10-31T20:25:55.373Z",
-      "skillFolderHash": "893331fcbb10563e78a0ccacd85fc29254e5c2b5",
+      "skillFolderHash": "c831870d50f898dceef150129045387faf2f4cbc",
       "skillPath": "skills/performance-optimization/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-24T15:15:14.261Z"
+      "updatedAt": "2026-12-04T09:06:15.558Z"
     },
     "planning-and-task-breakdown": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -476,22 +545,34 @@
       "updatedAt": "2026-11-10T22:09:07.136Z"
     },
     "receiving-code-review": {
-      "installedAt": "2026-09-11T21:52:52.412Z",
-      "skillFolderHash": "b5e154fc3ec7a6a0b1e710eebacc2168620cc428",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.190Z",
+      "skillFolderHash": "3657cad5cda8291fd6e261c51da2d3c6776be3e1",
       "skillPath": "skills/receiving-code-review/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-11T21:52:52.412Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.190Z"
+    },
+    "recording-architecture-decisions": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.191Z",
+      "skillFolderHash": "9fb381bf6a92d0f0ccd9e713b8d339af6ac26ce3",
+      "skillPath": "skills/recording-architecture-decisions/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.191Z"
     },
     "requesting-code-review": {
-      "installedAt": "2026-09-11T21:52:52.413Z",
-      "skillFolderHash": "f4a6749898702895ea4fd57c7f186cf43205b99a",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.191Z",
+      "skillFolderHash": "012a56e1508b532d96ba085d033de5b534ebb4af",
       "skillPath": "skills/requesting-code-review/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-10-12T12:23:05.503Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.191Z"
     },
     "research": {
       "installedAt": "2026-08-06T23:31:03.982Z",
@@ -541,22 +622,24 @@
       "updatedAt": "2026-11-07T18:31:20.709Z"
     },
     "subagent-driven-development": {
-      "installedAt": "2026-09-11T21:52:52.413Z",
-      "skillFolderHash": "c04a61186680d4cfc6784136d0421cd4abcfb40c",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.192Z",
+      "skillFolderHash": "8d82796a1d958f68cf3d726caa4916c9c23fcfc1",
       "skillPath": "skills/subagent-driven-development/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-10T22:09:12.857Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.192Z"
     },
     "systematic-debugging": {
-      "installedAt": "2026-09-11T21:52:52.413Z",
-      "skillFolderHash": "774f23e27e35cb0a89ede39156e7b079fbb84190",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.193Z",
+      "skillFolderHash": "51673118e45cee577a5a931ccb069c27944053e9",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-11-10T22:09:12.884Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.193Z"
     },
     "tdd": {
       "installedAt": "2026-08-06T23:31:03.982Z",
@@ -577,13 +660,14 @@
       "updatedAt": "2026-10-10T00:11:01.281Z"
     },
     "test-driven-development": {
-      "installedAt": "2026-09-11T21:52:52.414Z",
-      "skillFolderHash": "847144cf0824095922c0d4875648b9fa74877e1a",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.194Z",
+      "skillFolderHash": "ab58a78aeee5fd5dba4035ea0a4c6e0aa09a7d24",
       "skillPath": "skills/test-driven-development/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-22T21:48:23.152Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.194Z"
     },
     "tldraw-skill": {
       "installedAt": "2026-06-17T21:26:58.383Z",
@@ -632,6 +716,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-05T15:07:41.805Z"
     },
+    "ui-ux-governance": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.195Z",
+      "skillFolderHash": "026a48b18897e46a732e77de0b0252054adff518",
+      "skillPath": "skills/ui-ux-governance/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.195Z"
+    },
     "unslop": {
       "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
       "installedAt": "2026-08-19T18:40:44.743Z",
@@ -641,6 +735,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cursor/plugins.git",
       "updatedAt": "2026-11-19T18:06:46.259Z"
+    },
+    "update-aegis": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.195Z",
+      "skillFolderHash": "033ae6eebab3f58db5380722c751bc1e2d29bb28",
+      "skillPath": "skills/update-aegis/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.195Z"
+    },
+    "using-aegis": {
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.196Z",
+      "skillFolderHash": "2e24f4888f1643aa9e9fb78d7ff2ccfdbac74c4c",
+      "skillPath": "skills/using-aegis/SKILL.md",
+      "source": "GanyuanRan/Aegis",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.196Z"
     },
     "using-agent-skills": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -653,31 +767,24 @@
       "updatedAt": "2026-11-24T15:15:14.323Z"
     },
     "using-git-worktrees": {
-      "installedAt": "2026-09-11T21:52:52.414Z",
-      "skillFolderHash": "d2b8357b922667a091bfe967840abf5ae84ce99c",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.197Z",
+      "skillFolderHash": "95ad70cd05ece77dd50f440ed85e09e808becbdd",
       "skillPath": "skills/using-git-worktrees/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-11T21:52:52.414Z"
-    },
-    "using-superpowers": {
-      "installedAt": "2026-09-11T21:52:52.414Z",
-      "skillFolderHash": "4c777432715fe58984d212a36aedc6a18472e512",
-      "skillPath": "skills/using-superpowers/SKILL.md",
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-22T21:48:24.982Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.197Z"
     },
     "verification-before-completion": {
-      "installedAt": "2026-09-11T21:52:52.415Z",
-      "skillFolderHash": "a4cb0b69aaefeab540947a7f1642bdaad810e37a",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.198Z",
+      "skillFolderHash": "fea615439efdb8363a0e8f8eb4370ca10703178d",
       "skillPath": "skills/verification-before-completion/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-11T21:52:52.415Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.198Z"
     },
     "wait-what": {
       "installedAt": "2026-08-06T23:31:03.983Z",
@@ -717,22 +824,24 @@
       "updatedAt": "2026-09-01T05:37:27.898Z"
     },
     "writing-plans": {
-      "installedAt": "2026-09-11T21:52:52.415Z",
-      "skillFolderHash": "cc97fa00eb2ccd4f283e34eb2ba06a48e1e679f7",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.199Z",
+      "skillFolderHash": "1c57c238246b402cb1d96a9266d6464fc4d799ce",
       "skillPath": "skills/writing-plans/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-09-28T07:49:07.749Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.199Z"
     },
     "writing-skills": {
-      "installedAt": "2026-09-11T21:52:52.415Z",
-      "skillFolderHash": "660ede63b84ce5d07ef28cccc2973165e2ca06e2",
+      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "installedAt": "2026-12-04T09:05:54.200Z",
+      "skillFolderHash": "de5b4385c9a4edf0589e67bf348074181b5fc022",
       "skillPath": "skills/writing-skills/SKILL.md",
-      "source": "obra/superpowers",
+      "source": "GanyuanRan/Aegis",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "updatedAt": "2026-10-27T16:11:30.971Z"
+      "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
+      "updatedAt": "2026-12-04T09:05:54.200Z"
     }
   },
   "version": 3

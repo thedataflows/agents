@@ -33,7 +33,7 @@ digraph when_to_use {
 
 ### 1. Observe the Symptom
 ```
-Error: git init failed in ~/project/packages/core
+Error: git init failed in /Users/jesse/project/packages/core
 ```
 
 ### 2. Find Immediate Cause
@@ -98,28 +98,38 @@ npm test 2>&1 | grep 'DEBUG git init'
 
 If something appears during tests but you don't know which test:
 
-Use the bisection script `find-polluter.sh` in this directory:
+Use the per-file scan script `find-polluter.sh` in this directory:
 
 ```bash
-bash ./find-polluter.sh '.git' 'src/**/*.test.ts'
+bash ./find-polluter.sh '.git' 'src/*.test.ts'
 ```
 
-Runs tests one-by-one, stops at first polluter. See script for usage.
+Runs `npm test -- <file>` one file at a time; confirm your test runner honors
+that filter. Patterns use `find -path`, where `*` also spans directory
+separators. Use a clean fixture and a path that does not already exist.
+Exit 1 identifies the first invocation after which pollution appears, even if
+the test fails; confirm attribution by rerunning it in isolation. Exit 2 means
+inconclusive (no matches, existing pollution, unavailable runner, or failed
+invocations without pollution). Exit 0 only means no new pollution was observed
+in the successful invocations, not proof that the suite is pollution-free.
 
 ## Real Example: Empty projectDir
 
-**Symptom:** `.git` created in `packages/core/` (source code)
+**Symptom:** `.git` created in `packages/core/` (source tree polluted)
 
-**Trace chain:**
-1. `git init` runs in `process.cwd()` ← empty cwd parameter
-2. WorktreeManager called with empty projectDir
-3. Session.create() passed empty string
-4. Test accessed `context.tempDir` before beforeEach
-5. setupCoreTest() returns `{ tempDir: '' }` initially
+**5-level trace (mapped to diagnostic layers):**
 
-**Root cause:** Top-level variable initialization accessing empty value
+| Level | Diagnostic layer | Finding |
+| --- | --- | --- |
+| L1 | Symptom | `.git` directory appears in `packages/core/` (source code) |
+| L2 | Logic | `git init` received empty `cwd` → `process.cwd()` resolves as fallback |
+| L3 | System | `WorktreeManager` passed empty `projectDir` across component boundary |
+| L4 | System | `Session.create()` passed empty string — the ownership seam |
+| L5 | Root | Test accessed `context.tempDir` before `beforeEach` lifecycle completed |
 
-**Fix:** Made tempDir a getter that throws if accessed before beforeEach
+**Root cause:** top-level variable initialization accessing value before lifecycle ready
+
+**Fix:** made `tempDir` a getter that throws if accessed before `beforeEach`
 
 **Also added defense-in-depth:**
 - Layer 1: Project.create() validates directory
