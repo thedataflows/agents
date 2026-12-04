@@ -19,6 +19,66 @@
     "zed"
   ],
   "skills": {
+    "a-b-test-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.157Z",
+      "skillFolderHash": "734f6a80329c47358851df23f057b85d96f77e2a",
+      "skillPath": "prototyping-testing/skills/a-b-test-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.157Z"
+    },
+    "accessibility-audit": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.158Z",
+      "skillFolderHash": "aaa634013413bd690b98a3d3fa27462289f70b4a",
+      "skillPath": "design-systems/skills/accessibility-audit/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.158Z"
+    },
+    "accessibility-test-plan": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.159Z",
+      "skillFolderHash": "f71b2c8e0b4c97c12042d831261eece323cb3119",
+      "skillPath": "prototyping-testing/skills/accessibility-test-plan/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.159Z"
+    },
+    "aesthetic-usability": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.160Z",
+      "skillFolderHash": "53e140cba66a6e71f9b04f1df396fd1628ccfac2",
+      "skillPath": "ui-design/skills/aesthetic-usability/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.160Z"
+    },
+    "affinity-diagram": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.161Z",
+      "skillFolderHash": "62d6e1f4ac9165a7b62e82eb9f89dc9c70e5f9ad",
+      "skillPath": "design-research/skills/affinity-diagram/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.161Z"
+    },
+    "animation-principles": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.162Z",
+      "skillFolderHash": "b2693d9e648a6176d8c70ddad6b32f34b0ace4a5",
+      "skillPath": "interaction-design/skills/animation-principles/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.162Z"
+    },
     "anti-entropy-governance": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.182Z",
@@ -66,6 +126,16 @@
       "sourceUrl": "https://github.com/ast-grep/agent-skill.git",
       "updatedAt": "2026-11-10T22:09:07.097Z"
     },
+    "behavioural-analytics": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.162Z",
+      "skillFolderHash": "df024c0f98cb954e57ce992377c3f7e1d4ebf26a",
+      "skillPath": "design-research/skills/behavioural-analytics/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.162Z"
+    },
     "blast-radius": {
       "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
       "installedAt": "2026-08-19T19:00:23.895Z",
@@ -96,6 +166,36 @@
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-12-04T09:06:13.441Z"
     },
+    "business-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.163Z",
+      "skillFolderHash": "0315415478c2e3b6e76c9f4f38e3c74b77fc3f9f",
+      "skillPath": "ux-strategy/skills/business-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.163Z"
+    },
+    "card-sort-analysis": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.164Z",
+      "skillFolderHash": "39d8bb4bc7f39af13f1bf25c8ae6c7273eeae50d",
+      "skillPath": "design-research/skills/card-sort-analysis/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.164Z"
+    },
+    "case-study": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.164Z",
+      "skillFolderHash": "372215833e1417b4b4b75ba8172079c8170b92cf",
+      "skillPath": "designer-toolkit/skills/case-study/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.164Z"
+    },
     "ci-cd-and-automation": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "installedAt": "2026-10-31T20:25:55.371Z",
@@ -105,6 +205,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.190Z"
+    },
+    "click-test-plan": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.165Z",
+      "skillFolderHash": "7216af1dfd9e41fbe7b94caf33f2485f10d173b7",
+      "skillPath": "prototyping-testing/skills/click-test-plan/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.165Z"
     },
     "code-review": {
       "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
@@ -144,6 +254,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-31T20:22:01.684Z"
     },
+    "color-system": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.166Z",
+      "skillFolderHash": "e1e7ef728542b8b2b3ea5784646257055a9503b2",
+      "skillPath": "ui-design/skills/color-system/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.166Z"
+    },
     "communicating-concisely": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.184Z",
@@ -154,6 +274,56 @@
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.184Z"
     },
+    "competitive-analysis": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.167Z",
+      "skillFolderHash": "268407bd2ef772b696fc1abad7add01943e579c5",
+      "skillPath": "ux-strategy/skills/competitive-analysis/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.167Z"
+    },
+    "component-spec": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.167Z",
+      "skillFolderHash": "d4f8dd4999ced8628a1c671c83b63b950107e23b",
+      "skillPath": "design-systems/skills/component-spec/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.167Z"
+    },
+    "concept-selection": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.168Z",
+      "skillFolderHash": "7442d458cc81782151474a23595a35fc3ad7c6b3",
+      "skillPath": "prototyping-testing/skills/concept-selection/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.168Z"
+    },
+    "content-strategy": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.169Z",
+      "skillFolderHash": "8b0d4b0d9489208e8a726d5e51c7c50759d9d765",
+      "skillPath": "ux-strategy/skills/content-strategy/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.169Z"
+    },
+    "conversational-ux": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.171Z",
+      "skillFolderHash": "cc421bb79d9712b403a12c87cb096395d892fa04",
+      "skillPath": "interaction-design/skills/conversational-ux/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.171Z"
+    },
     "convert-documents-to-markdown": {
       "installedAt": "2026-08-10T20:16:43.424Z",
       "skillFolderHash": "8559245000abebb500dfad53ef82fa383448b719",
@@ -162,6 +332,96 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/firecrawl/anydoc.git",
       "updatedAt": "2026-09-04T19:13:45.402Z"
+    },
+    "critique-affordance": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.172Z",
+      "skillFolderHash": "00ddf9dd1e6bcd5bf9870a01368779b71c2966ed",
+      "skillPath": "visual-critique/skills/critique-affordance/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.172Z"
+    },
+    "critique-brand-consistency": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.173Z",
+      "skillFolderHash": "6f898f620d338b322622d53fbaba3170ede14870",
+      "skillPath": "visual-critique/skills/critique-brand-consistency/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.173Z"
+    },
+    "critique-color": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.174Z",
+      "skillFolderHash": "9a1c6c29292e4e24af65297d20780b2f68f4fb0f",
+      "skillPath": "visual-critique/skills/critique-color/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.174Z"
+    },
+    "critique-composition": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.175Z",
+      "skillFolderHash": "e6a39dff98d9156fc07b15b02d27403f3f6ce1e9",
+      "skillPath": "visual-critique/skills/critique-composition/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.175Z"
+    },
+    "critique-information-density": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.176Z",
+      "skillFolderHash": "c90803b63febc7feb27cec52696bc368d6076b68",
+      "skillPath": "visual-critique/skills/critique-information-density/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.176Z"
+    },
+    "critique-typography": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.177Z",
+      "skillFolderHash": "c5a3d67a3ed397df6492411f289a2dd6b47365a1",
+      "skillPath": "visual-critique/skills/critique-typography/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.177Z"
+    },
+    "critique-visual-hierarchy": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.178Z",
+      "skillFolderHash": "fe52b47a5654f0901787201ab0f620f87956fc17",
+      "skillPath": "visual-critique/skills/critique-visual-hierarchy/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.178Z"
+    },
+    "dark-mode-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.178Z",
+      "skillFolderHash": "92f41dfd2a2f3adc80fd4a16e1b5f2553363e6ed",
+      "skillPath": "ui-design/skills/dark-mode-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.178Z"
+    },
+    "data-visualization": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.180Z",
+      "skillFolderHash": "8fa9b80d2e0b13c35707ce6b3dd8d0fc1980d95e",
+      "skillPath": "ui-design/skills/data-visualization/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.180Z"
     },
     "debugging-and-error-recovery": {
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
@@ -182,6 +442,126 @@
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-10-31T20:25:55.372Z"
     },
+    "design-brief": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.181Z",
+      "skillFolderHash": "89f51b43d90e3c4a1e2c9250d4023a0192ae1711",
+      "skillPath": "ux-strategy/skills/design-brief/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.181Z"
+    },
+    "design-critique": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.183Z",
+      "skillFolderHash": "0c92f0413be881542c03e5bed05ac34ea9c10b57",
+      "skillPath": "design-ops/skills/design-critique/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.183Z"
+    },
+    "design-debt-audit": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.184Z",
+      "skillFolderHash": "839660fa2b92ed28b2a78f2df1d314551d8de428",
+      "skillPath": "design-ops/skills/design-debt-audit/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.184Z"
+    },
+    "design-impact-reporting": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.184Z",
+      "skillFolderHash": "9d8584fa5072b8cb81bcbf139f34f12bac39b8d1",
+      "skillPath": "design-ops/skills/design-impact-reporting/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.184Z"
+    },
+    "design-negotiation": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.185Z",
+      "skillFolderHash": "25d60d8fbc6184482e075453b9b193e797eab8d6",
+      "skillPath": "designer-toolkit/skills/design-negotiation/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.185Z"
+    },
+    "design-principles": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.186Z",
+      "skillFolderHash": "6b3ef0e4514d2801455f2381fec07744f637bfb9",
+      "skillPath": "ux-strategy/skills/design-principles/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.186Z"
+    },
+    "design-qa-checklist": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.187Z",
+      "skillFolderHash": "de713d5c8c41d83240f6310972c6ecea9e3731db",
+      "skillPath": "design-ops/skills/design-qa-checklist/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.187Z"
+    },
+    "design-rationale": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.188Z",
+      "skillFolderHash": "b2544b01e379c60de93e383d43265b4787f9656b",
+      "skillPath": "designer-toolkit/skills/design-rationale/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.188Z"
+    },
+    "design-review-process": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.189Z",
+      "skillFolderHash": "20054934807272e78793898ecda667827aa0b372",
+      "skillPath": "design-ops/skills/design-review-process/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.189Z"
+    },
+    "design-sprint-plan": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.189Z",
+      "skillFolderHash": "97686d4e4eb4a6767926e964d0802461b0cb74f6",
+      "skillPath": "design-ops/skills/design-sprint-plan/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.189Z"
+    },
+    "design-system-adoption": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.190Z",
+      "skillFolderHash": "78c4dea73661f3dc713a23bc619a10b3bf9a7460",
+      "skillPath": "designer-toolkit/skills/design-system-adoption/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.190Z"
+    },
+    "design-system-governance": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.191Z",
+      "skillFolderHash": "ce9ece95ef5d8d10bf4387bbf9f5dd99f40c7e9f",
+      "skillPath": "design-systems/skills/design-system-governance/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.191Z"
+    },
     "design-taste-frontend": {
       "installedAt": "2026-08-11T11:06:27.703Z",
       "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
@@ -190,6 +570,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
       "updatedAt": "2026-11-10T22:09:11.545Z"
+    },
+    "design-token": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.191Z",
+      "skillFolderHash": "76879bdab7f98004ec210801674a0d0dcc445cba",
+      "skillPath": "design-systems/skills/design-token/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.191Z"
+    },
+    "design-token-audit": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.192Z",
+      "skillFolderHash": "2d868c38e7b7f86bf8684dbf6d4d5ebb257bfff9",
+      "skillPath": "designer-toolkit/skills/design-token-audit/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.192Z"
     },
     "diagnosing-bugs": {
       "installedAt": "2026-08-06T23:31:03.980Z",
@@ -209,6 +609,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
       "updatedAt": "2026-12-02T06:29:28.858Z"
+    },
+    "diary-study-plan": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.193Z",
+      "skillFolderHash": "26cd041273eaa4ccf424844ecd31eaa5754dc751",
+      "skillPath": "design-research/skills/diary-study-plan/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.193Z"
     },
     "dispatching-parallel-agents": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -230,15 +640,55 @@
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-12-04T09:06:14.968Z"
     },
+    "documentation-template": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.193Z",
+      "skillFolderHash": "6c6428bd9a77e8c5899571b5f6ecbbf9adad00a8",
+      "skillPath": "design-systems/skills/documentation-template/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.193Z"
+    },
+    "doherty-threshold": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.194Z",
+      "skillFolderHash": "c1958b8c1036ed9e3b6ef1b89e6c1b45369fef84",
+      "skillPath": "interaction-design/skills/doherty-threshold/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.194Z"
+    },
     "domain-modeling": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.980Z",
-      "skillFolderHash": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
+      "skillFolderHash": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-02T06:28:19.599Z"
+      "updatedAt": "2026-12-04T23:39:37.289Z"
+    },
+    "empathy-map": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.195Z",
+      "skillFolderHash": "1ffb31a1bdae5e0b23af4e869779ebd18db1e67e",
+      "skillPath": "design-research/skills/empathy-map/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.195Z"
+    },
+    "error-handling-ux": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.196Z",
+      "skillFolderHash": "91d606a4fdc2ddc9ab815225b3a5b1585f704bf3",
+      "skillPath": "interaction-design/skills/error-handling-ux/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.196Z"
     },
     "establishing-project-context": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -259,6 +709,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.186Z"
+    },
+    "experience-map": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.197Z",
+      "skillFolderHash": "35cc328d8ae820375c8c221a951f56f8121bebcd",
+      "skillPath": "ux-strategy/skills/experience-map/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.197Z"
+    },
+    "feedback-patterns": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.198Z",
+      "skillFolderHash": "da2c3d03daa410f7034012faeed5a8bfd6a04a83",
+      "skillPath": "interaction-design/skills/feedback-patterns/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.198Z"
     },
     "figma-designer": {
       "installedAt": "2026-11-14T12:59:24.276Z",
@@ -289,6 +759,26 @@
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.187Z"
     },
+    "fitts-law": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.198Z",
+      "skillFolderHash": "a7d2361d6fb1f8d20642e9b60e31070fa039fbba",
+      "skillPath": "interaction-design/skills/fitts-law/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.198Z"
+    },
+    "form-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.199Z",
+      "skillFolderHash": "c655cd0b27b6a6a805bb26c6b3f82fa2328232c0",
+      "skillPath": "interaction-design/skills/form-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.199Z"
+    },
     "frontend-ui-engineering": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "installedAt": "2026-10-31T20:25:55.372Z",
@@ -298,6 +788,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.213Z"
+    },
+    "gesture-patterns": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.200Z",
+      "skillFolderHash": "b2c0f75a9f3fe2356a5b4bb49282cc0c236eb360",
+      "skillPath": "interaction-design/skills/gesture-patterns/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.200Z"
     },
     "goal-framing": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -328,13 +828,14 @@
       "updatedAt": "2026-08-22T17:22:34.602Z"
     },
     "grilling": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-31T20:22:02.952Z"
+      "updatedAt": "2026-12-04T23:39:12.422Z"
     },
     "handoff": {
       "installedAt": "2026-08-06T23:31:03.981Z",
@@ -344,6 +845,36 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-06T14:52:41.409Z"
+    },
+    "handoff-spec": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.201Z",
+      "skillFolderHash": "bafc324eb908968ba5f70132603c6fe43db9379b",
+      "skillPath": "design-ops/skills/handoff-spec/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.201Z"
+    },
+    "heuristic-evaluation": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.202Z",
+      "skillFolderHash": "1954e524c0480248f88d974b42fa8c9c0fc7d25e",
+      "skillPath": "prototyping-testing/skills/heuristic-evaluation/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.202Z"
+    },
+    "hicks-law": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.204Z",
+      "skillFolderHash": "eff7bd00d795ea96f5df145b23d50051043d299c",
+      "skillPath": "interaction-design/skills/hicks-law/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.204Z"
     },
     "html": {
       "installedAt": "2026-06-19T12:02:24.109Z",
@@ -383,6 +914,16 @@
       "sourceUrl": "https://github.com/blader/humanizer.git",
       "updatedAt": "2026-11-24T15:15:14.173Z"
     },
+    "icon-system": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.205Z",
+      "skillFolderHash": "5a787ca2c23f4355803fb01a4791edee2cdfd167",
+      "skillPath": "design-systems/skills/icon-system/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.205Z"
+    },
     "idea-refine": {
       "installedAt": "2026-10-31T20:25:55.375Z",
       "skillFolderHash": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
@@ -391,6 +932,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-10-31T20:25:55.375Z"
+    },
+    "illustration-style": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.207Z",
+      "skillFolderHash": "d3eb328b07276c5d0398f7f5e814541b66387d0e",
+      "skillPath": "ui-design/skills/illustration-style/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.207Z"
     },
     "impeccable": {
       "commit": "63469aab280ac4e0829ef97f85f7a224c85569ca",
@@ -403,14 +954,14 @@
       "updatedAt": "2026-12-04T09:06:17.981Z"
     },
     "implement": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
+      "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-02T06:28:53.342Z"
+      "updatedAt": "2026-12-04T23:39:38.850Z"
     },
     "improve-codebase-architecture": {
       "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
@@ -432,6 +983,66 @@
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.238Z"
     },
+    "information-architecture": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.208Z",
+      "skillFolderHash": "2fedd4106f74ef8e38588414adc4462bc47c3fee",
+      "skillPath": "ux-strategy/skills/information-architecture/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.208Z"
+    },
+    "interfaces-that-feel": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.211Z",
+      "skillFolderHash": "3a5bd90a2df3d543867aa517b026e8196367da8b",
+      "skillPath": "interaction-design/skills/interfaces-that-feel/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.211Z"
+    },
+    "interview-script": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.212Z",
+      "skillFolderHash": "13d3ee44d5faf36bf354654f06dec7230c2f0258",
+      "skillPath": "design-research/skills/interview-script/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.212Z"
+    },
+    "jakobs-law": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.214Z",
+      "skillFolderHash": "01509e8a2e3ff79c560beeafea54d4ceb0693425",
+      "skillPath": "interaction-design/skills/jakobs-law/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.214Z"
+    },
+    "jobs-to-be-done": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.216Z",
+      "skillFolderHash": "81d5e0f836efa2b9aca1b59914cc99c10e794b7c",
+      "skillPath": "design-research/skills/jobs-to-be-done/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.216Z"
+    },
+    "journey-map": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.220Z",
+      "skillFolderHash": "61479416dd4c331b84fc82d541014842abf4103a",
+      "skillPath": "design-research/skills/journey-map/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.220Z"
+    },
     "landing-page-design": {
       "installedAt": "2026-11-14T12:59:24.277Z",
       "skillFolderHash": "62da74ea6c3d29ace1e8617f853862272cacad91",
@@ -440,6 +1051,96 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/elayadesign/ai-design-skills.git",
       "updatedAt": "2026-11-14T12:59:24.277Z"
+    },
+    "law-of-closure": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.222Z",
+      "skillFolderHash": "b89f716b1a73df6c9693eac2f87759244e411662",
+      "skillPath": "ui-design/skills/law-of-closure/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.222Z"
+    },
+    "law-of-common-region": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.229Z",
+      "skillFolderHash": "d49c2a1576b22e8bf52630a3a5e8f6cb503f59c6",
+      "skillPath": "ui-design/skills/law-of-common-region/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.229Z"
+    },
+    "law-of-continuity": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.233Z",
+      "skillFolderHash": "e90048bfac245f60a5b7d82e4cd22343d9aff152",
+      "skillPath": "ui-design/skills/law-of-continuity/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.233Z"
+    },
+    "law-of-figure-ground": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.235Z",
+      "skillFolderHash": "c66b29fec688a720c7e674e605720bde5b6dd0d9",
+      "skillPath": "ui-design/skills/law-of-figure-ground/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.235Z"
+    },
+    "law-of-proximity": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.238Z",
+      "skillFolderHash": "e989c19a12c4cc277062f51940156e50bc57d787",
+      "skillPath": "ui-design/skills/law-of-proximity/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.238Z"
+    },
+    "law-of-similarity": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.245Z",
+      "skillFolderHash": "2c8580344db667063a3ed5c9c73db6ca2e867395",
+      "skillPath": "ui-design/skills/law-of-similarity/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.245Z"
+    },
+    "layout-grid": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.246Z",
+      "skillFolderHash": "5eef4985ac94ae7b40ff8764c5ba9dfc87deffa2",
+      "skillPath": "ui-design/skills/layout-grid/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.246Z"
+    },
+    "loading-states": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.249Z",
+      "skillFolderHash": "9cce8442e43121bceb98be657d117a5a90e5eba1",
+      "skillPath": "interaction-design/skills/loading-states/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.249Z"
+    },
+    "localization-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.251Z",
+      "skillFolderHash": "2507a2df99d3df565101f00ce54f27caab2e31d4",
+      "skillPath": "design-systems/skills/localization-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.251Z"
     },
     "long-task-continuation": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -451,6 +1152,86 @@
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.189Z"
     },
+    "metrics-definition": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.252Z",
+      "skillFolderHash": "19d72aa614a0a16caa5ad46cb8b1301763c73e69",
+      "skillPath": "ux-strategy/skills/metrics-definition/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.252Z"
+    },
+    "micro-interaction-spec": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.254Z",
+      "skillFolderHash": "d77f7ae0c5f8cc2c28727db98de11c74a215e0ba",
+      "skillPath": "interaction-design/skills/micro-interaction-spec/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.254Z"
+    },
+    "millers-law": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.256Z",
+      "skillFolderHash": "a9689f466c1f6f3c616785fe35ff7ee7b6270aaf",
+      "skillPath": "interaction-design/skills/millers-law/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.256Z"
+    },
+    "motion-system": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.257Z",
+      "skillFolderHash": "6225bfc4f7a53956d4dfc2c809ebe24067c4edf7",
+      "skillPath": "design-systems/skills/motion-system/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.257Z"
+    },
+    "naming-convention": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.259Z",
+      "skillFolderHash": "5e78727098740564c9d02fe7be868d9f2da466a1",
+      "skillPath": "design-systems/skills/naming-convention/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.259Z"
+    },
+    "navigation-patterns": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.261Z",
+      "skillFolderHash": "52a243e6444ccf2c3565a88c387c074e4785fe83",
+      "skillPath": "interaction-design/skills/navigation-patterns/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.261Z"
+    },
+    "north-star-vision": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.265Z",
+      "skillFolderHash": "ca86f2f798d3d77770fa61a5c8974527e620d4d3",
+      "skillPath": "ux-strategy/skills/north-star-vision/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.265Z"
+    },
+    "onboarding-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.266Z",
+      "skillFolderHash": "333cc0b657e5fdfc98270537964ea8eb25dbad67",
+      "skillPath": "interaction-design/skills/onboarding-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.266Z"
+    },
     "open-code-review-delegate": {
       "commit": "959f8f5bb6fca717d4af05996103ad960a77cc99",
       "installedAt": "2026-11-20T23:11:10.484Z",
@@ -460,6 +1241,46 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/alibaba/open-code-review.git",
       "updatedAt": "2026-11-24T15:15:14.367Z"
+    },
+    "opportunity-framework": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.268Z",
+      "skillFolderHash": "025a8d923c17a97dd96db8303ff8bd4c9d4e4445",
+      "skillPath": "ux-strategy/skills/opportunity-framework/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.268Z"
+    },
+    "parallel-concepts": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.270Z",
+      "skillFolderHash": "e94f25732e1cbbdbe9f772dae0f3ceb9342d1372",
+      "skillPath": "prototyping-testing/skills/parallel-concepts/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.270Z"
+    },
+    "pattern-library": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.271Z",
+      "skillFolderHash": "d477827af66eac65da1fd5d1dc41d679b0cf94b7",
+      "skillPath": "design-systems/skills/pattern-library/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.271Z"
+    },
+    "peak-end-rule": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.272Z",
+      "skillFolderHash": "a7d3165df458168a024ab164166acfea1e490a7e",
+      "skillPath": "interaction-design/skills/peak-end-rule/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.272Z"
     },
     "performance-optimization": {
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
@@ -480,6 +1301,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.280Z"
+    },
+    "platform-conventions": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.273Z",
+      "skillFolderHash": "dbb44203caf5a35cbfa69bb9a51f56b473b44163",
+      "skillPath": "ui-design/skills/platform-conventions/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.273Z"
     },
     "ponytail": {
       "installedAt": "2026-09-05T21:35:32.238Z",
@@ -535,14 +1366,55 @@
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
       "updatedAt": "2026-10-10T00:11:23.600Z"
     },
+    "presentation-deck": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.274Z",
+      "skillFolderHash": "c263dc4048a063be447352bbf1e6b0cc979ee46e",
+      "skillPath": "designer-toolkit/skills/presentation-deck/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.274Z"
+    },
     "prototype": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.982Z",
-      "skillFolderHash": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "skillFolderHash": "8772a89f74943327faafd692747b6cd778af7cca",
       "skillPath": "skills/engineering/prototype/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-10T22:09:07.136Z"
+      "updatedAt": "2026-12-04T23:39:17.186Z"
+    },
+    "prototype-strategy": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.275Z",
+      "skillFolderHash": "80ac9518372e6ccf5b13f5a0c0298458b414c70b",
+      "skillPath": "prototyping-testing/skills/prototype-strategy/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.275Z"
+    },
+    "qual-quant-triangulation": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.277Z",
+      "skillFolderHash": "89431a3468fc52843b76ef4d2d70f1e1a5952c9d",
+      "skillPath": "design-research/skills/qual-quant-triangulation/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.277Z"
+    },
+    "readable-measure": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.278Z",
+      "skillFolderHash": "14f13869ebcbbfa20e732a9b27a51476da42cc97",
+      "skillPath": "ui-design/skills/readable-measure/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.278Z"
     },
     "receiving-code-review": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -583,15 +1455,46 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-31T20:22:05.738Z"
     },
+    "research-repository": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.280Z",
+      "skillFolderHash": "4ee84bcc6cbdf33e43ff063d955a2d7c1c301a93",
+      "skillPath": "design-research/skills/research-repository/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.280Z"
+    },
+    "responsive-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.282Z",
+      "skillFolderHash": "eee78519d77682e6fa7de97397dbeac504b125ee",
+      "skillPath": "ui-design/skills/responsive-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.282Z"
+    },
     "retro": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-10-10T00:04:50.189Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "335c1862a43da9d629abafdb79ca0c0de118be08",
+      "skillFolderHash": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
       "skillPath": "skills/engineering/retro/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-10T00:04:50.189Z"
+      "updatedAt": "2026-12-04T23:39:19.040Z"
+    },
+    "search-ux": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.283Z",
+      "skillFolderHash": "e36e08b9a5e54f51e481e848766a231dff7b6aed",
+      "skillPath": "interaction-design/skills/search-ux/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.283Z"
     },
     "security-and-hardening": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -603,6 +1506,26 @@
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
       "updatedAt": "2026-11-24T15:15:14.305Z"
     },
+    "serial-position-effect": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.285Z",
+      "skillFolderHash": "4f4db7957f592469bd82704947dcc698b002a4ff",
+      "skillPath": "interaction-design/skills/serial-position-effect/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.285Z"
+    },
+    "service-blueprint": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.288Z",
+      "skillFolderHash": "2cfb7548ef85191d054015a8b37e281edd62210a",
+      "skillPath": "ux-strategy/skills/service-blueprint/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.288Z"
+    },
     "show-me": {
       "installedAt": "2026-09-13T20:37:18.010Z",
       "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
@@ -611,6 +1534,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/humanlayer/skills.git",
       "updatedAt": "2026-09-22T21:48:30.043Z"
+    },
+    "spacing-system": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.289Z",
+      "skillFolderHash": "fdeae6b46bab4565f34a5feb0b34c974342e0116",
+      "skillPath": "ui-design/skills/spacing-system/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.289Z"
     },
     "stageshow": {
       "installedAt": "2026-11-07T18:31:20.709Z",
@@ -621,6 +1554,26 @@
       "sourceUrl": "https://github.com/benjitaylor/skills.git",
       "updatedAt": "2026-11-07T18:31:20.709Z"
     },
+    "stakeholder-alignment": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.291Z",
+      "skillFolderHash": "96fdf75a2ff0affa3fca4e683bcac41a169fffff",
+      "skillPath": "ux-strategy/skills/stakeholder-alignment/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.291Z"
+    },
+    "state-machine": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.292Z",
+      "skillFolderHash": "c4730b04e1df11cae5f6f6f9b7c4d16bb4fd2abd",
+      "skillPath": "interaction-design/skills/state-machine/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.292Z"
+    },
     "subagent-driven-development": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.192Z",
@@ -630,6 +1583,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.192Z"
+    },
+    "summarize-interview": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.293Z",
+      "skillFolderHash": "1fad41da02230bdb2a5416af30c46e9d4483d4c3",
+      "skillPath": "design-research/skills/summarize-interview/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.293Z"
+    },
+    "survey-design": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.295Z",
+      "skillFolderHash": "6be6ad6c6af84b6e3f8e427ff671cb8856f2a873",
+      "skillPath": "design-research/skills/survey-design/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.295Z"
     },
     "systematic-debugging": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -659,6 +1632,26 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-10T00:11:01.281Z"
     },
+    "team-workflow": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.297Z",
+      "skillFolderHash": "5b9df17c318adba9ac831f0777d9d0b93327f4a4",
+      "skillPath": "design-ops/skills/team-workflow/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.297Z"
+    },
+    "teslers-law": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.299Z",
+      "skillFolderHash": "7248169639f7fcb8e357ea14355688c6634cc9c1",
+      "skillPath": "interaction-design/skills/teslers-law/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.299Z"
+    },
     "test-driven-development": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.194Z",
@@ -668,6 +1661,26 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.194Z"
+    },
+    "test-scenario": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.300Z",
+      "skillFolderHash": "981fa2126cc4917194877196bc4ef44b69870e8f",
+      "skillPath": "prototyping-testing/skills/test-scenario/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.300Z"
+    },
+    "theming-system": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.302Z",
+      "skillFolderHash": "5d676f7b0dbbfa47e72a5601dd3cd121ae26b90c",
+      "skillPath": "design-systems/skills/theming-system/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.302Z"
     },
     "tldraw-skill": {
       "installedAt": "2026-06-17T21:26:58.383Z",
@@ -716,6 +1729,16 @@
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "updatedAt": "2026-10-05T15:07:41.805Z"
     },
+    "typography-scale": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.304Z",
+      "skillFolderHash": "f88b7a9382f60c6b457bb07015e860187515748f",
+      "skillPath": "ui-design/skills/typography-scale/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.304Z"
+    },
     "ui-ux-governance": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.195Z",
@@ -745,6 +1768,36 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.195Z"
+    },
+    "usability-test-plan": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.305Z",
+      "skillFolderHash": "c96b3070bf262b81c8497ab5b9a1d6f95b893f16",
+      "skillPath": "design-research/skills/usability-test-plan/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.305Z"
+    },
+    "user-flow-diagram": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.306Z",
+      "skillFolderHash": "a95c9b033bd94bd9ed26387b7f35b17c14ce3800",
+      "skillPath": "prototyping-testing/skills/user-flow-diagram/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.306Z"
+    },
+    "user-persona": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.308Z",
+      "skillFolderHash": "f1cd3514c5ce94fe51240dd7185346cba6e5f8b3",
+      "skillPath": "design-research/skills/user-persona/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.308Z"
     },
     "using-aegis": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -776,6 +1829,16 @@
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.197Z"
     },
+    "ux-writing": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.310Z",
+      "skillFolderHash": "bd639cacfd318d55f9b008c145b90d12b3c3db93",
+      "skillPath": "designer-toolkit/skills/ux-writing/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.310Z"
+    },
     "verification-before-completion": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.198Z",
@@ -785,6 +1848,36 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.198Z"
+    },
+    "version-control-strategy": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.311Z",
+      "skillFolderHash": "17c2575deecdeb35bb01f89cef6bebecf46513aa",
+      "skillPath": "design-ops/skills/version-control-strategy/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.311Z"
+    },
+    "visual-hierarchy": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.312Z",
+      "skillFolderHash": "0aef6d3db9111f277b59da043929ceba0b46500e",
+      "skillPath": "ui-design/skills/visual-hierarchy/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.312Z"
+    },
+    "von-restorff-effect": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.313Z",
+      "skillFolderHash": "cfcf94fe6339e7dbfcfbd0fefc95ae661cef5d73",
+      "skillPath": "ui-design/skills/von-restorff-effect/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.313Z"
     },
     "wait-what": {
       "installedAt": "2026-08-06T23:31:03.983Z",
@@ -796,22 +1889,34 @@
       "updatedAt": "2026-10-05T15:07:43.037Z"
     },
     "wayfinder": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.983Z",
-      "skillFolderHash": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
+      "skillFolderHash": "c07afab997657c6a95f4a26bc335d6bc431e81a9",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-31T20:22:07.024Z"
+      "updatedAt": "2026-12-04T23:39:19.806Z"
+    },
+    "wireframe-spec": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.315Z",
+      "skillFolderHash": "871bed17085bcc025dae2703b03df1ab28a8e72f",
+      "skillPath": "prototyping-testing/skills/wireframe-spec/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.315Z"
     },
     "wizard": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "installedAt": "2026-08-06T23:31:03.983Z",
-      "skillFolderHash": "e396d3ba97c723a78ffd350fb14a3c409137b306",
+      "skillFolderHash": "937925e7d23471881ab9cdd0c04cc61af9c36a4d",
       "skillPath": "skills/engineering/wizard/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-10T22:09:07.179Z"
+      "updatedAt": "2026-12-04T23:39:20.618Z"
     },
     "writing-for-agents": {
       "installedAt": "2026-08-06T23:31:03.983Z",
@@ -842,6 +1947,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
       "updatedAt": "2026-12-04T09:05:54.200Z"
+    },
+    "zeigarnik-effect": {
+      "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "installedAt": "2026-12-04T23:37:30.317Z",
+      "skillFolderHash": "e9ab40049df96b546be3c98c7f55932a0f03b560",
+      "skillPath": "interaction-design/skills/zeigarnik-effect/SKILL.md",
+      "source": "Owl-Listener/designer-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
+      "updatedAt": "2026-12-04T23:37:30.317Z"
     }
   },
   "version": 3
