@@ -10,6 +10,7 @@ description: 'Trigger when user asks to implement, change, fix, or refactor code
 - If you must reuse existing agent sessions, compact their context first
 - The user might specify what models to use for sub-agents, accept it
 - In case of sub-agent failure, attempt to recover the session using the next available model
+- Unless specified, balance the load of sub-agents across available models, and use the appropriate model for the task at hand, not necessarily the strongest.
 
 ## Rules
 

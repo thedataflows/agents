@@ -99,14 +99,14 @@
       "updatedAt": "2026-10-31T20:25:55.371Z"
     },
     "archify": {
-      "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+      "commit": "3d3709c917008c9ea6fc7d365bb054e74f55ec99",
       "installedAt": "2026-08-23T22:04:08.818Z",
-      "skillFolderHash": "17e3b5bf3bbccad96e2baf9c71791b02e8ca1734",
+      "skillFolderHash": "48419617bce9205af70cd726a120f682407cab5d",
       "skillPath": "archify/SKILL.md",
       "source": "tt-a1i/archify",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tt-a1i/archify.git",
-      "updatedAt": "2026-12-02T06:29:21.411Z"
+      "updatedAt": "2026-12-06T10:15:33.685Z"
     },
     "ast-grep": {
       "installedAt": "2026-07-23T10:30:56.069Z",
@@ -601,14 +601,14 @@
       "updatedAt": "2026-10-10T00:10:55.623Z"
     },
     "diagram-design": {
-      "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+      "commit": "d493a68c765801dc4dd656f023d30534df41f51a",
       "installedAt": "2026-09-02T21:05:52.011Z",
-      "skillFolderHash": "45eb5f65eac61c65ca28af4eff26e36f863562df",
+      "skillFolderHash": "f769500ddd559f580f35557c23f62a74224f321a",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-02T06:29:28.858Z"
+      "updatedAt": "2026-12-06T10:15:35.531Z"
     },
     "diary-study-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -838,13 +838,14 @@
       "updatedAt": "2026-12-04T23:39:12.422Z"
     },
     "handoff": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "skillFolderHash": "44fecd2acde867438e5373f50921487af6313a83",
       "skillPath": "skills/productivity/handoff/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-06T14:52:41.409Z"
+      "updatedAt": "2026-12-06T10:15:33.706Z"
     },
     "handoff-spec": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
