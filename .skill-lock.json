@@ -109,22 +109,24 @@
       "updatedAt": "2026-12-07T12:13:28.546Z"
     },
     "ast-grep": {
+      "commit": "eeaf83b410a230308f611dccdb8c701c1c667e20",
       "installedAt": "2026-07-23T10:30:56.069Z",
-      "skillFolderHash": "6348724abcf567de5944e0ed0dfd7ec280ffced2",
+      "skillFolderHash": "f6910f14ad9dc5d2546ba0da28696c4806c43e4c",
       "skillPath": "ast-grep/skills/ast-grep/SKILL.md",
       "source": "ast-grep/agent-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ast-grep/agent-skill.git",
-      "updatedAt": "2026-11-10T22:09:07.082Z"
+      "updatedAt": "2026-12-14T23:23:57.921Z"
     },
     "ast-grep-outline": {
+      "commit": "eeaf83b410a230308f611dccdb8c701c1c667e20",
       "installedAt": "2026-07-23T10:30:56.070Z",
-      "skillFolderHash": "674e18dc4236cf9ce407c908c11b8b9bf1c94d79",
-      "skillPath": "ast-grep/skills/outline/SKILL.md",
+      "skillFolderHash": "cb68ff3048ba296872c8b98fa17e9d4df2bd6ec0",
+      "skillPath": "ast-grep/skills/ast-grep-outline/SKILL.md",
       "source": "ast-grep/agent-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/ast-grep/agent-skill.git",
-      "updatedAt": "2026-11-10T22:09:07.097Z"
+      "updatedAt": "2026-12-14T23:23:57.926Z"
     },
     "behavioural-analytics": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -217,14 +219,14 @@
       "updatedAt": "2026-12-04T23:37:30.165Z"
     },
     "code-review": {
-      "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.979Z",
-      "skillFolderHash": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "skillPath": "skills/engineering/code-review/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T09:06:16.175Z"
+      "updatedAt": "2026-12-14T23:23:59.229Z"
     },
     "code-review-and-quality": {
       "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
@@ -601,14 +603,14 @@
       "updatedAt": "2026-10-10T00:10:55.623Z"
     },
     "diagram-design": {
-      "commit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+      "commit": "649625125295c9befca4151a6c06838d2f735fd4",
       "installedAt": "2026-09-02T21:05:52.011Z",
-      "skillFolderHash": "36ee45b878d33e2bc3b780ebfc1607aedef8ae6b",
+      "skillFolderHash": "0f19676e7ddc6b78ac063fdd0033a8b014f838ac",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-07T12:13:31.837Z"
+      "updatedAt": "2026-12-14T23:24:24.702Z"
     },
     "diary-study-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -828,14 +830,14 @@
       "updatedAt": "2026-08-22T17:22:34.602Z"
     },
     "grilling": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillFolderHash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T23:39:12.422Z"
+      "updatedAt": "2026-12-14T23:24:00.301Z"
     },
     "handoff": {
       "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
@@ -905,15 +907,15 @@
       "updatedAt": "2026-08-06T23:26:55.544Z"
     },
     "humanizer": {
-      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
       "installedAt": "2026-09-13T20:47:15.586Z",
       "pluginName": "humanizer",
-      "skillFolderHash": "a32f24407364c74c812b43c15926d638bee1e072",
+      "skillFolderHash": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
       "skillPath": "SKILL.md",
       "source": "blader/humanizer",
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
-      "updatedAt": "2026-11-24T15:15:14.173Z"
+      "updatedAt": "2026-12-14T23:24:45.169Z"
     },
     "icon-system": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -945,14 +947,14 @@
       "updatedAt": "2026-12-04T23:37:30.207Z"
     },
     "impeccable": {
-      "commit": "63469aab280ac4e0829ef97f85f7a224c85569ca",
+      "commit": "c8c5f7d4271496e2743051d024c79cc2150fead1",
       "installedAt": "2026-11-19T18:09:49.299Z",
-      "skillFolderHash": "19e0d5c8a00c4e57398a3f731660ebe0435cb385",
+      "skillFolderHash": "c245a6074e9487be0b672a7590c62a27d3e132b8",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-04T09:06:17.981Z"
+      "updatedAt": "2026-12-14T23:24:47.332Z"
     },
     "implement": {
       "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
@@ -965,14 +967,14 @@
       "updatedAt": "2026-12-04T23:39:38.850Z"
     },
     "improve-codebase-architecture": {
-      "commit": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "008e786d49ce1d7deac4d74ca3c39e95741d44a9",
+      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T09:06:17.100Z"
+      "updatedAt": "2026-12-14T23:24:20.063Z"
     },
     "incremental-implementation": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -1144,14 +1146,14 @@
       "updatedAt": "2026-12-04T23:37:30.251Z"
     },
     "long-task-continuation": {
-      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "commit": "9c3b4c643d7ad3ea55de6da74220f909ce289186",
       "installedAt": "2026-12-04T09:05:54.189Z",
-      "skillFolderHash": "7e259e12542b49d92476424dcdf8344b46e6fdd0",
+      "skillFolderHash": "13f2bf53466c5a8a8012774918f1a63a8375f6ec",
       "skillPath": "skills/long-task-continuation/SKILL.md",
       "source": "GanyuanRan/Aegis",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
-      "updatedAt": "2026-12-04T09:05:54.189Z"
+      "updatedAt": "2026-12-14T23:23:51.655Z"
     },
     "metrics-definition": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1350,22 +1352,24 @@
       "updatedAt": "2026-10-19T21:06:22.437Z"
     },
     "ponytail-help": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "installedAt": "2026-09-05T21:35:32.241Z",
-      "skillFolderHash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
+      "skillFolderHash": "ff3eb4f3801c77b95f8f1eae84a4978f5b97c3b7",
       "skillPath": "skills/ponytail-help/SKILL.md",
       "source": "DietrichGebert/ponytail",
       "sourceType": "github",
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-10-19T21:06:24.899Z"
+      "updatedAt": "2026-12-14T23:24:48.777Z"
     },
     "ponytail-review": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "installedAt": "2026-09-05T21:35:32.241Z",
-      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "skillFolderHash": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
       "skillPath": "skills/ponytail-review/SKILL.md",
       "source": "DietrichGebert/ponytail",
       "sourceType": "github",
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-10-10T00:11:23.600Z"
+      "updatedAt": "2026-12-14T23:24:49.573Z"
     },
     "presentation-deck": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1616,23 +1620,24 @@
       "updatedAt": "2026-12-04T09:05:54.193Z"
     },
     "tdd": {
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.982Z",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-10-10T00:11:00.005Z"
+      "updatedAt": "2026-12-14T23:24:20.069Z"
     },
     "teach": {
-      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.982Z",
-      "skillFolderHash": "d4df5a54aa4c4d5f105c0822446896f296d23867",
+      "skillFolderHash": "7ae07617979cbb2ad1a90bc4668c2f4f60538e30",
       "skillPath": "skills/productivity/teach/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-07T12:13:29.911Z"
+      "updatedAt": "2026-12-14T23:24:22.963Z"
     },
     "team-workflow": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1842,14 +1847,14 @@
       "updatedAt": "2026-12-04T23:37:30.310Z"
     },
     "verification-before-completion": {
-      "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
+      "commit": "9c3b4c643d7ad3ea55de6da74220f909ce289186",
       "installedAt": "2026-12-04T09:05:54.198Z",
-      "skillFolderHash": "fea615439efdb8363a0e8f8eb4370ca10703178d",
+      "skillFolderHash": "4755f2a0628e5c3d57f9c395fa59de60dc7b41fe",
       "skillPath": "skills/verification-before-completion/SKILL.md",
       "source": "GanyuanRan/Aegis",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GanyuanRan/Aegis.git",
-      "updatedAt": "2026-12-04T09:05:54.198Z"
+      "updatedAt": "2026-12-14T23:23:51.673Z"
     },
     "version-control-strategy": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1891,14 +1896,14 @@
       "updatedAt": "2026-10-05T15:07:43.037Z"
     },
     "wayfinder": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "installedAt": "2026-08-06T23:31:03.983Z",
-      "skillFolderHash": "c07afab997657c6a95f4a26bc335d6bc431e81a9",
+      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T23:39:19.806Z"
+      "updatedAt": "2026-12-14T23:24:23.890Z"
     },
     "wireframe-spec": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
