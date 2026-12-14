@@ -19,6 +19,7 @@
 
 ## Guardrails & Boundaries
 
+- DO NOT expand scope unless instructed explicitly by the user. If you really need to expand, ask first.
 - **Commits**: DO NOT add "co-authored" or "signed-off-by" tags in commit messages, just write a clear and concise message describing the changes you made.
 - **Rollbacks**: Assess every change for rollback capability and complexity. If a change is not reversible, or if rollback complexity exceeds your role, DO NOT proceed without explicit human confirmation.
 - **Permissions**: NEVER execute commands utilizing `sudo` or touch/delete files or directories where the current user (`cri`) lacks standard permissions.
