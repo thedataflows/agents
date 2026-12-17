@@ -603,14 +603,14 @@
       "updatedAt": "2026-10-10T00:10:55.623Z"
     },
     "diagram-design": {
-      "commit": "649625125295c9befca4151a6c06838d2f735fd4",
+      "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
       "installedAt": "2026-09-02T21:05:52.011Z",
-      "skillFolderHash": "0f19676e7ddc6b78ac063fdd0033a8b014f838ac",
+      "skillFolderHash": "e310ac9ff4e3ebc4bbf9c3be9d974105df9e71ba",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-14T23:24:24.702Z"
+      "updatedAt": "2026-12-17T20:29:41.266Z"
     },
     "diary-study-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -947,24 +947,24 @@
       "updatedAt": "2026-12-04T23:37:30.207Z"
     },
     "impeccable": {
-      "commit": "c8c5f7d4271496e2743051d024c79cc2150fead1",
+      "commit": "c4e8ace6101d33025a047676096752e8d470cc74",
       "installedAt": "2026-11-19T18:09:49.299Z",
-      "skillFolderHash": "c245a6074e9487be0b672a7590c62a27d3e132b8",
+      "skillFolderHash": "7ca1e37cae01e88e2eb298743607d8a04b41b223",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-14T23:24:47.332Z"
+      "updatedAt": "2026-12-17T20:30:04.605Z"
     },
     "implement": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "installedAt": "2026-08-06T23:31:03.981Z",
-      "skillFolderHash": "32be9fae74e687e927c5ed2c7ebe72e8ba40180b",
+      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T23:39:38.850Z"
+      "updatedAt": "2026-12-17T20:29:38.564Z"
     },
     "improve-codebase-architecture": {
       "commit": "665a2d04a818b88e57e5f535f958794134857c25",
@@ -1896,14 +1896,14 @@
       "updatedAt": "2026-10-05T15:07:43.037Z"
     },
     "wayfinder": {
-      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "installedAt": "2026-08-06T23:31:03.983Z",
-      "skillFolderHash": "1ff04a2f61432554ac7cac676c0b01e682474dd6",
+      "skillFolderHash": "d1a09107256c675ba10ad0947ca14f348e68accd",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-14T23:24:23.890Z"
+      "updatedAt": "2026-12-17T20:29:40.135Z"
     },
     "wireframe-spec": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
