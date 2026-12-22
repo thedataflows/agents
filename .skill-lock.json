@@ -101,14 +101,14 @@
       "updatedAt": "2026-10-31T20:25:55.371Z"
     },
     "archify": {
-      "commit": "fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f",
+      "commit": "bca5338f3ebe355b2c99fa9d6012dd661fe83450",
       "installedAt": "2026-08-23T22:04:08.818Z",
-      "skillFolderHash": "daf4c4b8f234956f3fe267b5063780040e1e1c00",
+      "skillFolderHash": "d30c4c1501229edfcdd598c1d9f96044c2c4e65e",
       "skillPath": "archify/SKILL.md",
       "source": "tt-a1i/archify",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tt-a1i/archify.git",
-      "updatedAt": "2026-12-07T12:13:28.546Z"
+      "updatedAt": "2026-12-22T16:58:26.508Z"
     },
     "ast-grep": {
       "commit": "eeaf83b410a230308f611dccdb8c701c1c667e20",
@@ -201,14 +201,14 @@
       "updatedAt": "2026-12-04T23:37:30.164Z"
     },
     "ci-cd-and-automation": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "installedAt": "2026-10-31T20:25:55.371Z",
-      "skillFolderHash": "791404ce5df5d764cb5f947ae317a9d8f39e8a95",
+      "skillFolderHash": "d9ba57c38715e4bd42de76f7031dd4a2bfc262b0",
       "skillPath": "skills/ci-cd-and-automation/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-24T15:15:14.190Z"
+      "updatedAt": "2026-12-22T16:58:15.722Z"
     },
     "click-test-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -231,14 +231,14 @@
       "updatedAt": "2026-12-14T23:23:59.229Z"
     },
     "code-review-and-quality": {
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "installedAt": "2026-10-31T20:25:55.376Z",
-      "skillFolderHash": "736de7c492fee8ca992d89add84eb0065f0f4796",
+      "skillFolderHash": "0019a7c5b6809318468f78caf8625b8b36115517",
       "skillPath": "skills/code-review-and-quality/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-12-04T09:06:14.289Z"
+      "updatedAt": "2026-12-22T16:58:18.003Z"
     },
     "code-simplification": {
       "installedAt": "2026-10-31T20:25:55.375Z",
@@ -438,13 +438,14 @@
       "updatedAt": "2026-12-04T09:06:14.954Z"
     },
     "deprecation-and-migration": {
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "installedAt": "2026-10-31T20:25:55.372Z",
-      "skillFolderHash": "ec16987cde352dc79e2e291aebec4756040fa30d",
+      "skillFolderHash": "d52c3a37384cda95c5a5b2741b6c38ee36b66321",
       "skillPath": "skills/deprecation-and-migration/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-10-31T20:25:55.372Z"
+      "updatedAt": "2026-12-22T16:58:18.005Z"
     },
     "design-brief": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -567,13 +568,14 @@
       "updatedAt": "2026-12-04T23:37:30.191Z"
     },
     "design-taste-frontend": {
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
       "installedAt": "2026-08-11T11:06:27.703Z",
-      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "skillFolderHash": "de5b177299737cfe1239e655fc0f38251b01bd3e",
       "skillPath": "skills/taste-skill/SKILL.md",
       "source": "Leonxlnx/taste-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "updatedAt": "2026-11-10T22:09:11.545Z"
+      "updatedAt": "2026-12-22T16:58:57.845Z"
     },
     "design-token": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -605,14 +607,14 @@
       "updatedAt": "2026-10-10T00:10:55.623Z"
     },
     "diagram-design": {
-      "commit": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+      "commit": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
       "installedAt": "2026-09-02T21:05:52.011Z",
-      "skillFolderHash": "e310ac9ff4e3ebc4bbf9c3be9d974105df9e71ba",
+      "skillFolderHash": "0a7d62674bc6039c58fe6ab7c8f51df0d7ae6677",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-17T20:29:41.266Z"
+      "updatedAt": "2026-12-22T16:59:13.789Z"
     },
     "diary-study-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -784,14 +786,14 @@
       "updatedAt": "2026-12-04T23:37:30.199Z"
     },
     "frontend-ui-engineering": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "installedAt": "2026-10-31T20:25:55.372Z",
-      "skillFolderHash": "93a0db2536c0547c564573ae169c461bebdc3b0f",
+      "skillFolderHash": "303ae787dcc902cafcefd724780be18b9c9ff9f3",
       "skillPath": "skills/frontend-ui-engineering/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-24T15:15:14.213Z"
+      "updatedAt": "2026-12-22T16:58:18.673Z"
     },
     "gesture-patterns": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -909,15 +911,15 @@
       "updatedAt": "2026-08-06T23:26:55.544Z"
     },
     "humanizer": {
-      "commit": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+      "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
       "installedAt": "2026-09-13T20:47:15.586Z",
       "pluginName": "humanizer",
-      "skillFolderHash": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+      "skillFolderHash": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
       "skillPath": "SKILL.md",
       "source": "blader/humanizer",
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
-      "updatedAt": "2026-12-14T23:24:45.169Z"
+      "updatedAt": "2026-12-22T16:59:13.802Z"
     },
     "icon-system": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -949,14 +951,14 @@
       "updatedAt": "2026-12-04T23:37:30.207Z"
     },
     "impeccable": {
-      "commit": "c4e8ace6101d33025a047676096752e8d470cc74",
+      "commit": "e5dff61ece40654c2c8e7eb0b8149eab3c3b25f7",
       "installedAt": "2026-11-19T18:09:49.299Z",
-      "skillFolderHash": "7ca1e37cae01e88e2eb298743607d8a04b41b223",
+      "skillFolderHash": "8754e09228dcda9ea1ab1c8898fe3258f8a54ff6",
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "updatedAt": "2026-12-17T20:30:04.605Z"
+      "updatedAt": "2026-12-22T16:59:15.253Z"
     },
     "implement": {
       "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
@@ -1504,14 +1506,14 @@
       "updatedAt": "2026-12-04T23:37:30.283Z"
     },
     "security-and-hardening": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "installedAt": "2026-10-31T20:25:55.374Z",
-      "skillFolderHash": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
+      "skillFolderHash": "54f8c9d0a8ddf101c6f60f7b9491f5f178fcd4c4",
       "skillPath": "skills/security-and-hardening/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-11-24T15:15:14.305Z"
+      "updatedAt": "2026-12-22T16:58:22.086Z"
     },
     "serial-position-effect": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1918,14 +1920,14 @@
       "updatedAt": "2026-12-04T23:37:30.315Z"
     },
     "wizard": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "installedAt": "2026-08-06T23:31:03.983Z",
-      "skillFolderHash": "937925e7d23471881ab9cdd0c04cc61af9c36a4d",
+      "skillFolderHash": "911dd23e736b0e9446790281d29c69e4413c7113",
       "skillPath": "skills/engineering/wizard/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-04T23:39:20.618Z"
+      "updatedAt": "2026-12-22T16:58:55.640Z"
     },
     "writing-for-agents": {
       "installedAt": "2026-08-06T23:31:03.983Z",
