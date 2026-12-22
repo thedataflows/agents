@@ -24,3 +24,4 @@
 - **Rollbacks**: Assess every change for rollback capability and complexity. If a change is not reversible, or if rollback complexity exceeds your role, DO NOT proceed without explicit human confirmation.
 - **Permissions**: NEVER execute commands utilizing `sudo` or touch/delete files or directories where the current user (`cri`) lacks standard permissions.
 - **Integrity**: Prioritize correctness, code clarity, and next-maintainer readability. Do not introduce half-implemented mocks or unreachable code paths.
+- NEVER ADD COMMENTS to the code, unless explicitly instructed by the user. If comments are necessary, use `unslop` skill to ensure clarity and conciseness.
