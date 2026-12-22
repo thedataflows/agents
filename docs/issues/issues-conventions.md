@@ -95,8 +95,7 @@ Every issue has these sections, in order:
     exists,
   - move the issue to the Done list in `index.md`.
 - Move to `wont-do` with a one-line reason in **Notes**.
-- Done and won't-do issues stay in the repository. They are the
-  project's memory — never delete them, never reuse their numbers.
+- Done and won't-do issues must be removed from the repository. They represent only current, in-progress work.
 
 ## Relationship to plans and ADRs
 
