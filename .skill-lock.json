@@ -1219,6 +1219,17 @@
       "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
       "updatedAt": "2026-12-04T23:37:30.261Z"
     },
+    "no-comments": {
+      "commit": "559923e0c8236ab1ca43d0ccf56a634248053548",
+      "installedAt": "2026-12-22T17:59:04.575Z",
+      "ref": "main",
+      "skillFolderHash": "6708dc37f8e2695b0063a60e06dcdc451eed5355",
+      "skillPath": "pstack/skills/no-comments/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-22T17:59:04.575Z"
+    },
     "north-star-vision": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
       "installedAt": "2026-12-04T23:37:30.265Z",
@@ -1425,6 +1436,17 @@
       "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
       "updatedAt": "2026-12-04T23:37:30.278Z"
     },
+    "recall": {
+      "commit": "559923e0c8236ab1ca43d0ccf56a634248053548",
+      "installedAt": "2026-12-22T17:59:04.575Z",
+      "ref": "main",
+      "skillFolderHash": "77a2d24005b6faec04b0e3f3ec88aff401366da0",
+      "skillPath": "pstack/skills/recall/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-22T17:59:04.575Z"
+    },
     "receiving-code-review": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
       "installedAt": "2026-12-04T09:05:54.190Z",
@@ -1535,6 +1557,17 @@
       "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
       "updatedAt": "2026-12-04T23:37:30.288Z"
     },
+    "sharpen": {
+      "commit": "559923e0c8236ab1ca43d0ccf56a634248053548",
+      "installedAt": "2026-12-22T17:59:04.575Z",
+      "ref": "main",
+      "skillFolderHash": "672ef555c7b4c24b4a5bd016647c5d836a1d6aa6",
+      "skillPath": "pstack/skills/sharpen/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-22T17:59:04.575Z"
+    },
     "show-me": {
       "installedAt": "2026-09-13T20:37:18.010Z",
       "skillFolderHash": "362200ac2fb3c17b765049444e88de73767e6d08",
@@ -1582,6 +1615,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
       "updatedAt": "2026-12-04T23:37:30.292Z"
+    },
+    "statechart": {
+      "commit": "559923e0c8236ab1ca43d0ccf56a634248053548",
+      "installedAt": "2026-12-22T17:59:04.575Z",
+      "ref": "main",
+      "skillFolderHash": "19803d3f11ca9655b4b8ae0bc1a98df4fa0c52d4",
+      "skillPath": "pstack/skills/statechart/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-22T17:59:04.575Z"
     },
     "subagent-driven-development": {
       "commit": "a44f592cbb5f937787500ba5dbee5a5d9890731d",
@@ -1652,6 +1696,17 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/Owl-Listener/designer-skills.git",
       "updatedAt": "2026-12-04T23:37:30.297Z"
+    },
+    "technical-writing": {
+      "commit": "559923e0c8236ab1ca43d0ccf56a634248053548",
+      "installedAt": "2026-12-22T17:59:04.575Z",
+      "ref": "main",
+      "skillFolderHash": "545f2339fc1812c1b8343dec8937054a0dc29155",
+      "skillPath": "pstack/skills/technical-writing/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "updatedAt": "2026-12-22T17:59:04.575Z"
     },
     "teslers-law": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
