@@ -92,13 +92,14 @@
       "updatedAt": "2026-12-04T09:05:54.182Z"
     },
     "api-and-interface-design": {
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "installedAt": "2026-10-31T20:25:55.371Z",
-      "skillFolderHash": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
+      "skillFolderHash": "b41ea7cda97cfc5bb61ef427291749d6eb5600e3",
       "skillPath": "skills/api-and-interface-design/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-10-31T20:25:55.371Z"
+      "updatedAt": "2026-12-23T08:00:16.300Z"
     },
     "archify": {
       "commit": "bca5338f3ebe355b2c99fa9d6012dd661fe83450",
@@ -438,14 +439,14 @@
       "updatedAt": "2026-12-04T09:06:14.954Z"
     },
     "deprecation-and-migration": {
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "installedAt": "2026-10-31T20:25:55.372Z",
-      "skillFolderHash": "d52c3a37384cda95c5a5b2741b6c38ee36b66321",
+      "skillFolderHash": "b19e108d0ba512dbcaa83b32c5249560e3e55a9a",
       "skillPath": "skills/deprecation-and-migration/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-12-22T16:58:18.005Z"
+      "updatedAt": "2026-12-23T08:00:16.303Z"
     },
     "design-brief": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -607,14 +608,14 @@
       "updatedAt": "2026-10-10T00:10:55.623Z"
     },
     "diagram-design": {
-      "commit": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+      "commit": "aadb0331b392a43329d6bae45f5976e22a519a24",
       "installedAt": "2026-09-02T21:05:52.011Z",
-      "skillFolderHash": "0a7d62674bc6039c58fe6ab7c8f51df0d7ae6677",
+      "skillFolderHash": "b32b57aa678c3a2b081fc47b78582cf8e7211333",
       "skillPath": "skills/diagram-design/SKILL.md",
       "source": "cathrynlavery/diagram-design",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cathrynlavery/diagram-design.git",
-      "updatedAt": "2026-12-22T16:59:13.789Z"
+      "updatedAt": "2026-12-23T08:00:22.150Z"
     },
     "diary-study-plan": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1251,14 +1252,14 @@
       "updatedAt": "2026-12-04T23:37:30.266Z"
     },
     "open-code-review-delegate": {
-      "commit": "959f8f5bb6fca717d4af05996103ad960a77cc99",
+      "commit": "0b47afac16f34fa70618dcedde39d0a92c4f1557",
       "installedAt": "2026-11-20T23:11:10.484Z",
-      "skillFolderHash": "6c7a9c99a6b37ee032010c5190822662858de0aa",
+      "skillFolderHash": "0af90d1500386c3b0c034baa726147ea45619930",
       "skillPath": "skills/open-code-review-delegate/SKILL.md",
       "source": "alibaba/open-code-review",
       "sourceType": "github",
       "sourceUrl": "https://github.com/alibaba/open-code-review.git",
-      "updatedAt": "2026-11-24T15:15:14.367Z"
+      "updatedAt": "2026-12-23T08:00:23.405Z"
     },
     "opportunity-framework": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1301,14 +1302,14 @@
       "updatedAt": "2026-12-04T23:37:30.272Z"
     },
     "performance-optimization": {
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "installedAt": "2026-10-31T20:25:55.373Z",
-      "skillFolderHash": "c831870d50f898dceef150129045387faf2f4cbc",
+      "skillFolderHash": "55c34ac83fbc856356106a639495c408cfba2da2",
       "skillPath": "skills/performance-optimization/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-12-04T09:06:15.558Z"
+      "updatedAt": "2026-12-23T08:00:18.881Z"
     },
     "planning-and-task-breakdown": {
       "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -1528,14 +1529,14 @@
       "updatedAt": "2026-12-04T23:37:30.283Z"
     },
     "security-and-hardening": {
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "installedAt": "2026-10-31T20:25:55.374Z",
-      "skillFolderHash": "54f8c9d0a8ddf101c6f60f7b9491f5f178fcd4c4",
+      "skillFolderHash": "a15aacb706c53726989d400277d6d68e803fa980",
       "skillPath": "skills/security-and-hardening/SKILL.md",
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "updatedAt": "2026-12-22T16:58:22.086Z"
+      "updatedAt": "2026-12-23T08:00:19.781Z"
     },
     "serial-position-effect": {
       "commit": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
@@ -1982,7 +1983,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-22T16:58:55.640Z"
+      "updatedAt": "2026-12-23T08:00:21.267Z"
     },
     "writing-for-agents": {
       "installedAt": "2026-08-06T23:31:03.983Z",
