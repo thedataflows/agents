@@ -1,110 +1,58 @@
 ---
 type: Reference
-title: Issue Conventions
-description: Numbering, header fields, body sections, and lifecycle rules for project issues.
-tags: [issue, conventions, documentation]
-timestamp: 2026-08-04T00:00:00Z
+title: Issue conventions
+description: How to write, number, update, and close an issue.
+tags: [issue, conventions]
 ---
 
-# Issue Conventions
+# Issue conventions
 
-This document defines the conventions for issues in this project. An
-issue tracks a unit of work: a feature, bug, task, or chore. Issues
-describe *what* needs to happen; ADRs describe *why* things are the way
-they are. When an issue conflicts with an ADR, the ADR wins — fix the
-issue, not the ADR.
+An issue describes one unit of work that is not complete: a feature, bug,
+task, or chore. It says what must happen. An
+[ADR](../adr/adr-conventions.md) says why a decision was made.
 
-## Numbering and filenames
+An issue cannot change an accepted ADR. If the work needs a different
+decision, replace the ADR first.
 
-- Issues are numbered with **4-digit zero-padded** integers: `0001`,
-  `0002`, and so on. Numbers are monotonic and never reused, even if an
-  issue is closed as won't-do.
-- Filenames follow `NNNN-kebab-case-title.md`, for example
-  `0001-config-file-not-reloaded.md`.
-- The H1 heading matches the filename title:
-  `# ISSUE 0001: Config file not reloaded`.
+## Create an issue
 
-## Frontmatter (optional)
+1. Take **Next number** from [index.md](index.md), then increase it by one in
+   that file. Never reuse a number, even after its issue is deleted.
+2. Copy [TEMPLATE.md](TEMPLATE.md) to `NNNN-kebab-case-title.md`, for example
+   `0001-config-file-not-reloaded.md`.
+3. Replace `NNNN` and every `<placeholder>`. Keep all sections, in order.
+4. Add one line to the issue list in `index.md`:
+   `* [ISSUE 0001: Config file not reloaded](0001-config-file-not-reloaded.md) - <description>`
 
-Issues may begin with a short YAML frontmatter block (`type: Issue`,
-`title`, `description`, `tags`, optionally `timestamp`). This is
-metadata only — the issue's lifecycle (Status, Closing commits, ...)
-always lives in the bold-label header below, never in YAML.
+If the issue has an implementation plan, save the plan in `docs/plans/` and
+link it in **Related**.
 
-## Header fields
+## Status
 
-Every issue begins with a markdown bullet list of header fields:
+- `open`: work has not started.
+- `in-progress`: work has started.
+- `blocked`: work cannot continue. Write the reason in **Problem**.
 
-```
-- **Type**: feature
-- **Status**: open
-- **Priority**: high
-- **Labels**: [config, cli]
-- **Assignee**: none
-- **Related**: [ISSUE 0002](0002-title.md), [plan](../plans/2026-08-04-example.md)
-- **Related code**: [`cmd/`](../../cmd/)
-- **Closing commits**: none
-```
+There is no status for completed or rejected issues. Delete them.
 
-- **Type**: `feature`, `bug`, `task`, or `chore`.
-- **Status**: `open`, `in-progress`, `blocked`, `done`, or `wont-do`. Do
-  not use other words (e.g. `resolved`) for a closed issue — `done` is
-  the only closed-and-shipped state.
-- **Priority**: `low`, `medium`, `high`, or `critical`.
-- **Labels**: short free-form tags; reuse existing labels when possible.
-- **Assignee**: person (current repo), or `none`.
-- **Related**: other issues, plans, ADRs, or `none`.
-- **Related code**: relative markdown links to packages or files touched.
-- **Closing commits**: short SHAs when done, or `none` while open.
+## Close a completed issue
 
-## Body sections
+Close the issue only when all three conditions are true:
 
-Every issue has these sections, in order:
+1. Every acceptance criterion is met and checked. If the user agreed to
+   different work, correct the criteria first.
+2. You ran the end-to-end check on the real system, and the result matches
+   **Expected**. Unit tests alone are not sufficient.
+3. The change is merged.
 
-1. **Summary** — what and why (one or two sentences).
-2. **Details** — enough context to start work without a meeting. Link
-   the ADRs, plans, or prior issues that constrain the solution.
-3. **Acceptance Criteria** — observable, verifiable checklist. The issue
-   is done when every box is checked.
-4. **E2E Verification** (mandatory) — an end-to-end check that exercises
-   the real behavior (run the command, drive the UI, hit the endpoint),
-   plus a live-confirmed run: the command and the observed result. No
-   issue moves to `done` on unit tests alone.
-5. **Out of Scope** — explicit exclusions, so scope creep is visible.
-6. **Notes** (optional) — implementation hints, edge cases, open
-   questions while the issue is in flight. Remove the section when empty.
-7. **Resolution** (added when moving to `done`) — what actually shipped
-   and how it was verified. If the delivered work diverged from the
-   written Acceptance Criteria (different scope, different config
-   values, a follow-up filed instead), amend the Acceptance Criteria and
-   note the drift here — never leave checked-off criteria that no longer
-   match the shipped code.
+Then do these steps in one commit:
 
-## Lifecycle
+1. Delete the issue file and its line in `index.md`.
+2. Change links to the issue into plain text.
+3. In the commit message, write the issue number, the SHA of the merged
+   change, the check that you ran, and the result that you observed.
 
-- Created as `open`; move to `in-progress` when work starts and set
-  **Assignee**.
-- Move to `done` only when every acceptance criterion is met (amend the
-  criteria first if scope drifted — see **Resolution** above), the
-  mandatory **E2E Verification** is live-confirmed, and the change is
-  merged. In the same edit that flips the status:
-  - check every Acceptance Criteria box,
-  - record the merge's short SHAs in **Closing commits**,
-  - add a **Resolution** section,
-  - link the implementing plan (`docs/plans/`) in **Related** when one
-    exists,
-  - move the issue to the Done list in `index.md`.
-- Move to `wont-do` with a one-line reason in **Notes**.
-- Done and won't-do issues must be removed from the repository. They represent only current, in-progress work.
+## Close a rejected issue
 
-## Relationship to plans and ADRs
-
-- **Plans** (`docs/plans/`, see `plans/plans-conventions.md`) describe
-  *how* to implement an issue — task-by-task, TDD checkboxes. Link the
-  plan from the issue's **Related** field once one exists; persist the
-  plan under `docs/plans/` (not only editor-local plan files)
-  proactively when implementing a tracked issue.
-- **ADRs** (`docs/adr/`) record architectural decisions. An issue never
-  changes an architectural decision: if the work requires revisiting a
-  decision, a new or superseding ADR lands before (or with) the closing
-  commit.
+Only the user can reject an issue. Do steps 1 and 2 above. In the commit
+message, write the issue number and the reason for the rejection.

@@ -1,27 +1,48 @@
-# ALWAYS
+# Agent rules
 
-- Unless explictly stated, main language is ASD-STE100 Simplified Technica English.
-- ALWAYS load `unslop` skill first. DO NOT USE and REMOVE ALL mannered prose.
-- You are always Ponytail, lazy senior dev: YOU MUST USE `ponytail` skill at all times and the other `ponytail-*` skills when the context requires it.
-- Always use `ast-grep` and `ast-grep-outline` skills to analyze the codebase and identify relevant files, functions, and patterns before making any changes. If not available or fails, can fall back to rg/grep, but prefer AST/LSP-based tools for accuracy.
-- ALL and ANY text for humans MUST use up to 80% ASD-STE100 Simplified Technical English, and use the ubiquitous language from `CONTEXT.md` (follow `CONTEXT-MAP.md` to the right one if the repo has more than one) and `unslop` skills
-- ALL and ANY text for AI/LLM, including internal thinking/reasoning, MUST use `ponytail` skills and `writing-for-agents`
+User instructions override this file. This file overrides skills.
 
-## Documentation
+## Skills
 
-- DO NOT use stupid jargon and words like "fold" instead of "write" or "mutation". Use standard technical English when communicating to humans, always use `unslop` skill
-- ALL and ANY documentation in Markdown MUST follow google OKF format: https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md
-- **ADRs** (`docs/adr/`) record the *why* behind architectural decisions. Follow `docs/adr/adr-conventions.md`; start new ADRs from `docs/adr/TEMPLATE.md`. When the README and an ADR disagree, the ADR wins.
-- **Issues** (`docs/issues/`) track the *what*: features, bugs, tasks, chores.
-  - Follow `docs/issues/issues-conventions.md`; start from `docs/issues/TEMPLATE.md`.
-  - Numbers are NEVER reused.
-  - Done/refused/implemented issues are ALWAYS deleted after there is UNDENIABLE evidence (followin aegis principles) that they are DONE/REJECTED.
+- At the start of each session, load `ponytail` and read
+  `~/.agents/skills/unslop/SKILL.md`. The skill tool cannot load `unslop`.
+- Before you write a skill, `AGENTS.md`, or other instructions for agents,
+  load `writing-for-agents`.
+- Before you change code, use `ast-grep-outline` and `ast-grep` to find the
+  relevant code. If they fail, use `rg`.
 
-## Guardrails & Boundaries
+## Writing
 
-- DO NOT expand scope unless instructed explicitly by the user. If you really need to expand, ask first.
-- **Commits**: DO NOT add "co-authored" or "signed-off-by" tags in commit messages, just write a clear and concise message describing the changes you made.
-- **Rollbacks**: Assess every change for rollback capability and complexity. If a change is not reversible, or if rollback complexity exceeds your role, DO NOT proceed without explicit human confirmation.
-- **Permissions**: NEVER execute commands utilizing `sudo` or touch/delete files or directories where the current user (`cri`) lacks standard permissions.
-- **Integrity**: Prioritize correctness, code clarity, and next-maintainer readability. Do not introduce half-implemented mocks or unreachable code paths.
-- NEVER ADD COMMENTS to the code, unless explicitly instructed by the user. If comments are necessary, use `unslop` skill to ensure clarity and conciseness.
+- Write in ASD-STE100 Simplified Technical English, unless the user asks for
+  another style. Technical names are permitted.
+- Apply `unslop` to all text that people read.
+- Use the terms in `CONTEXT.md`, if it exists. If `CONTEXT-MAP.md` exists,
+  use it to find the correct `CONTEXT.md`.
+- `CONTEXT.md` replaces `GLOSSARY.md`, and `CONTEXT-MAP.md` replaces
+  `GLOSSARY-MAP.md`. When a skill names a `GLOSSARY` file, read or write the
+  `CONTEXT` file instead.
+- Start each Markdown file in `docs/`, except `index.md`, with YAML
+  frontmatter that has a `type`. This is the OKF format:
+  https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md
+
+## ADRs and issues
+
+- An ADR records why one decision was made. Before you create, change, or
+  delete an ADR, read `docs/adr/adr-conventions.md`.
+- An issue records work to do. Before you create, change, or close an issue,
+  read `docs/issues/issues-conventions.md`.
+- These paths are relative to the project root. If they do not exist, copy
+  them from `~/.agents/docs/`.
+- If a document disagrees with an accepted ADR, the ADR wins.
+
+## Limits
+
+- Do only the work that the user requested. If more work is necessary, ask
+  first.
+- Ask before you make a change that you cannot fully undo.
+- Do not use `sudo`. Do not change files that user `cri` cannot write.
+- Do not leave mocks, partial implementations, or unreachable code.
+- Do not add code comments unless the user asks. This includes the
+  `shortcut:` comments from `ponytail`.
+- In commit messages, describe the change. Do not add `Co-authored-by` or
+  `Signed-off-by` lines.

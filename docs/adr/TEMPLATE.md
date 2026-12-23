@@ -1,55 +1,39 @@
 ---
-type: ADR Template
-title: ADR Template
-description: Copy-and-fill template for new Architecture Decision Records.
-tags: [adr, template]
+type: ADR
+description: "<The decision, in one sentence>"
 ---
 
-# ADR NNNN: <Kebab-case title>
+# ADR NNNN: <Title that names the one decision>
 
-- **Status**: Accepted
-- **Date**: YYYY-MM-DD
+- **Status**: Proposed
+- **Date**: <YYYY-MM-DD, the date of the current status>
 - **Supersedes**: none
-- **Superseded by**: none
-- **Parent**: none
-- **Related code**: [`path/`](../../path/)
+- **Related**: <links to ADRs, issues, and code, or none>
 
 ## Context
 
-Describe the problem and the forces at play. What is being decided, and
-why now. Reference prior ADRs or inline decision IDs (D1, J-3, ...) when
-this decision refines or elevates an existing one.
+<The problem, the constraints, and why a decision is necessary now.>
 
 ## Decision
 
-**X1. <Short name for the sub-decision>.** The choice and its rationale.
-Reference the inline code tags and decision IDs used in the source so the
-ADR and the code stay cross-referenceable.
+We will <one decision>.
 
-**X2. <Short name>.** ...
+<Why this option is better than the alternatives.>
 
 ## Consequences
 
-**Positive.**
+**Positive**
 
-- ...
+- <Result>
 
-**Negative.**
+**Negative**
 
-- ...
+- <Cost or risk>
 
-## Alternatives Considered
+## Alternatives considered
 
-**A1. <Alternative>.** Rejection reason in one or two sentences.
+- **<Alternative>**: <why it was rejected, in one or two sentences>
 
-**A2. <Alternative>.** Rejection reason.
+## Revisit when
 
-## When this changes
-
-Revisit this ADR when any trigger fires.
-
-- **X1 - <trigger condition>.** What is back in scope if this fires.
-- **X2 - <trigger condition>.** ...
-
-Until one of these triggers fires, the decisions above are the intended
-design, not a temporary state.
+- <An observable event that makes this decision wrong or unnecessary>
